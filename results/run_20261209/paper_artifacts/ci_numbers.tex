@@ -1,0 +1,155 @@
+% Wilson 95% intervals for the adaptive runs, written by the notebook.
+% dataset | attack | defense | n | successes | ASR% | CI low% | CI high%
+% c10 | Border replacement | AdvQDet-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Continuous re-rendering | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | AdvQDet-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | OARS-RayS | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Border replacement | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Continuous re-rendering | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | Blacklight | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | OARS-RayS | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Border replacement | GWAD-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Continuous re-rendering | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-RayS | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | GWAD-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Border replacement | Label-only | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Continuous re-rendering | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-RayS | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | Label-only | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Border replacement | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Continuous re-rendering | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Feature blinding | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | OARS-RayS | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Border replacement | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Continuous re-rendering | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | Margin test | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | OARS-RayS | Margin test | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | OARS-SignOPT | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Border replacement | None | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Continuous re-rendering | None | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Border replacement | PIHA | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Continuous re-rendering | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-RayS | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Border replacement | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Continuous re-rendering | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-RayS | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | SD | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Border replacement | TREMOR | 1 | 1 | 100.0 | 20.7 | 100.0
+% c10 | Continuous re-rendering | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Cover traffic | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Feature blinding | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS+subspace | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-Boundary | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-HSJA | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-RayS | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | OARS-SignOPT | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% c10 | Sybil+interleave | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Cover traffic | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | AdvQDet-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | OARS-RayS | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | AdvQDet-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Cover traffic | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | Blacklight | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | OARS-RayS | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | Blacklight | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Cover traffic | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-RayS | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | GWAD-style | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | GWAD-style | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | Cover traffic | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-RayS | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | Label-only | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | Label-only | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | Cover traffic | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | Feature blinding | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | OARS-RayS | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | Lee et al. | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | Lee et al. | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | Cover traffic | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | Margin test | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | OARS-RayS | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | Margin test | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Cover traffic | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-RayS | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | PIHA | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Cover traffic | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Feature blinding | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-RayS | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | SD | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | SD | 1 | 1 | 100.0 | 20.7 | 100.0
+% in | Cover traffic | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-Boundary | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-HSJA | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-RayS | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | OARS-SignOPT | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
+% in | Sybil+interleave | TREMOR | 1 | 0 | 0.0 | 0.0 | 79.3
