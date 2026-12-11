@@ -1,0 +1,126 @@
+{
+ "tau_mem": 3.1767578125,
+ "tau_mem_v27": 3.1748046875,
+ "rows": [
+  {
+   "det": "SD",
+   "thr": 0.5,
+   "thr_v27": 0.5,
+   "same": true
+  },
+  {
+   "det": "Blacklight",
+   "thr": 47.0,
+   "thr_v27": 47,
+   "same": true
+  },
+  {
+   "det": "PIHA",
+   "thr": 0.0,
+   "thr_v27": 0,
+   "same": true
+  },
+  {
+   "det": "AdvQDet-style",
+   "thr": 0.9999075085272279,
+   "thr_v27": 0.999907509,
+   "same": true
+  },
+  {
+   "det": "GWAD-style",
+   "thr": 0.8200000000000001,
+   "thr_v27": 0.82,
+   "same": true
+  },
+  {
+   "det": "Lee et al.",
+   "thr": 0.096,
+   "thr_v27": 0.096,
+   "same": true
+  },
+  {
+   "det": "Margin test",
+   "thr": 0.016652387566325318,
+   "thr_v27": 0.0166523876,
+   "same": true
+  },
+  {
+   "det": "Label-only",
+   "thr": 5.0,
+   "thr_v27": 5,
+   "same": true
+  },
+  {
+   "det": "TREMOR",
+   "thr": 0.9299999999999999,
+   "thr_v27": 0.93,
+   "same": true
+  },
+  {
+   "det": "no label condition",
+   "thr": 0.9982730167093405,
+   "thr_v27": 0.998273017,
+   "same": true
+  },
+  {
+   "det": "logits instead of phi",
+   "thr": 0.94,
+   "thr_v27": 0.94,
+   "same": true
+  },
+  {
+   "det": "early layer instead of phi",
+   "thr": 0.99,
+   "thr_v27": 0.99,
+   "same": true
+  },
+  {
+   "det": "pixels instead of phi",
+   "thr": 0.95,
+   "thr_v27": 0.95,
+   "same": true
+  },
+  {
+   "det": "public encoder instead of phi",
+   "thr": 0.9199999999999999,
+   "thr_v27": 0.92,
+   "same": true
+  },
+  {
+   "det": "k=1",
+   "thr": 0.98,
+   "thr_v27": 0.98,
+   "same": true
+  },
+  {
+   "det": "k=3",
+   "thr": 0.95,
+   "thr_v27": 0.95,
+   "same": true
+  },
+  {
+   "det": "k=12",
+   "thr": 0.74,
+   "thr_v27": 0.74,
+   "same": true
+  },
+  {
+   "det": "store every query",
+   "thr": 0.9299999999999999,
+   "thr_v27": 0.93,
+   "same": true
+  },
+  {
+   "det": "sketch d=16",
+   "thr": 0.95,
+   "thr_v27": 0.95,
+   "same": true
+  },
+  {
+   "det": "sketch d=256",
+   "thr": 0.9299999999999999,
+   "thr_v27": 0.93,
+   "same": true
+  }
+ ]
+}

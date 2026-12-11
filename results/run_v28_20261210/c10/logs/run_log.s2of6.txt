@@ -1,0 +1,56 @@
+12-09 19:30:39 [  0.00h] INFO  | ========== v28 phase s2 starts; 29.56 h left
+12-09 19:30:39 [  0.00h] INFO  | v28_s2: 75 jobs for this process, 0 done or given up, tiers 0:12, 1:3, 2:60
+12-09 19:30:57 [  0.01h] INFO  | v28_s2 +1 (17.9s each, about 22 min for the 74 left)  last c10|resnet56|HSJA|2: {'n': 5000, 'best': 0.315, 'succ': True, 'init_n': 19}  GPU 1.2/24 GiB  time left 29.6 h
+12-09 19:34:49 [  0.07h] INFO  | v28_s2 +10 (25.0s each, about 27 min for the 65 left)  last c10|resnet20|SignOPT|44: {'n': 5000, 'best': 0.1677, 'succ': True, 'init_n': 154}  GPU 1.2/24 GiB  time left 29.5 h
+12-09 19:43:11 [  0.21h] INFO  | v28_s2 +20 (37.6s each, about 34 min for the 55 left)  last c10|resnet20|RayS|2: {'n': 5000, 'best': 0.0254, 'succ': True, 'init_n': 11}  GPU 1.2/24 GiB  time left 29.3 h
+12-09 19:53:03 [  0.37h] INFO  | v28_s2 +30 (44.8s each, about 34 min for the 45 left)  last c10|resnet20|GeoDA|14: {'n': 5000, 'best': 0.7787, 'succ': False, 'init_n': 11}  GPU 1.2/24 GiB  time left 29.2 h
+12-09 20:04:24 [  0.56h] INFO  | v28_s2 +40 (50.6s each, about 30 min for the 35 left)  last c10|resnet20|HSJA|26: {'n': 5000, 'best': 0.1369, 'succ': True, 'init_n': 19}  GPU 1.2/24 GiB  time left 29.0 h
+12-09 20:15:33 [  0.75h] INFO  | v28_s2 +50 (53.9s each, about 22 min for the 25 left)  last c10|resnet20|RayS|32: {'n': 5000, 'best': 0.0094, 'succ': True, 'init_n': 11}  GPU 1.2/24 GiB  time left 28.8 h
+12-09 20:23:56 [  0.89h] INFO  | v28_s2 +60 (53.3s each, about 13 min for the 15 left)  last c10|resnet20|GeoDA|44: {'n': 5000, 'best': 0.6833, 'succ': False, 'init_n': 11}  GPU 1.2/24 GiB  time left 28.7 h
+12-09 20:33:36 [  1.05h] INFO  | v28_s2 +70 (54.0s each, about 4 min for the 5 left)  last c10|resnet20|HSJA|56: {'n': 5000, 'best': 0.5767, 'succ': False, 'init_n': 19}  GPU 1.2/24 GiB  time left 28.5 h
+12-09 20:39:08 [  1.14h] INFO  | ========== v28 phase s2 returned after 68.5 min
+12-09 22:03:02 [  0.00h] INFO  | ========== v28 phase active starts; 27.02 h left
+12-09 22:03:02 [  0.00h] INFO  | v28_active_t0: 100 jobs for this process, 0 done or given up, tiers 0:100
+12-09 22:03:06 [  0.00h] INFO  | v28_active_t0 +1 (3.6s each, about 6 min for the 99 left)  last c10|resnet20|None|OARS-SignOPT|2: {'best': 0.2435, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 142}  GPU 0.1/24 GiB  time left 27.0 h
+12-09 22:03:56 [  0.02h] INFO  | GWAD-style classifier for c10/resnet20 trained on 3789 benign and 49950 attack windows
+12-09 22:06:28 [  0.06h] INFO  | v28_active_t0 +25 (8.2s each, about 10 min for the 75 left)  last c10|resnet20|PIHA|OARS-SignOPT|14: {'best': 2.0, 'succ': False, 'rejected': 4961, 'n': 5000, 'init_n': 781}  GPU 1.0/24 GiB  time left 27.0 h
+12-09 22:09:35 [  0.11h] INFO  | v28_active_t0 +50 (7.9s each, about 7 min for the 50 left)  last c10|resnet20|Label-only|OARS-SignOPT|26: {'best': 3.7849, 'succ': False, 'rejected': 27, 'n': 5000, 'init_n': 144}  GPU 1.0/24 GiB  time left 26.9 h
+12-09 22:12:53 [  0.17h] INFO  | v28_active_t0 +75 (7.9s each, about 3 min for the 25 left)  last c10|resnet20|PIHA|OARS-SignOPT|44: {'best': 2.2403, 'succ': False, 'rejected': 4901, 'n': 5000, 'init_n': 556}  GPU 1.0/24 GiB  time left 26.9 h
+12-09 22:15:58 [  0.22h] INFO  | v28_active_t0 +100 (7.8s each, about 0 min for the 0 left)  last c10|resnet20|Label-only|OARS-SignOPT|56: {'best': 4.4219, 'succ': False, 'rejected': 104, 'n': 5000, 'init_n': 214}  GPU 1.0/24 GiB  time left 26.8 h
+12-09 22:15:58 [  0.22h] INFO  | v28_ablation_t0: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:15:58 [  0.22h] INFO  | v28_active_t1: 110 jobs for this process, 0 done or given up, tiers 1:110
+12-09 22:16:00 [  0.22h] INFO  | v28_active_t1 +1 (2.0s each, about 4 min for the 109 left)  last c10|resnet20|None|OARS-HSJA|2: {'best': 0.2226, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 1.0/24 GiB  time left 26.8 h
+12-09 22:23:15 [  0.34h] INFO  | v28_active_t1 +25 (17.5s each, about 25 min for the 85 left)  last c10|resnet20|None|OARS-RayS|14: {'best': 0.0302, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 13}  GPU 3.2/24 GiB  time left 26.7 h
+12-09 22:29:58 [  0.45h] INFO  | v28_active_t1 +50 (16.8s each, about 17 min for the 60 left)  last c10|resnet20|None|Feature blinding|26: {'best': 2.2354, 'succ': False, 'rejected': 0, 'n': 5000, 'init_n': 19}  GPU 3.2/24 GiB  time left 26.6 h
+12-09 22:36:23 [  0.56h] INFO  | v28_active_t1 +75 (16.3s each, about 10 min for the 35 left)  last c10|resnet20|None|OARS+subspace|38: {'best': 2.3598, 'succ': False, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 3.2/24 GiB  time left 26.5 h
+12-09 22:43:27 [  0.67h] INFO  | v28_active_t1 +100 (16.5s each, about 3 min for the 10 left)  last c10|resnet20|None|OARS-HSJA|56: {'best': 0.4676, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:46:35 [  0.73h] INFO  | v28_ablation_t1: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:46:35 [  0.73h] INFO  | v28_active_t2: 50 jobs for this process, 0 done or given up, tiers 2:50
+12-09 22:46:42 [  0.73h] INFO  | v28_active_t2 +1 (6.9s each, about 6 min for the 49 left)  last c10|resnet20|TREMOR|OARS-HSJA|2: {'best': 2.0733, 'succ': False, 'rejected': 3864, 'n': 5000, 'init_n': 26}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:48:28 [  0.76h] INFO  | v28_active_t2 +25 (4.5s each, about 2 min for the 25 left)  last c10|resnet20|TREMOR@once2500|OARS-HSJA|26: {'best': 2.3241, 'succ': False, 'rejected': 356, 'n': 5000, 'init_n': 23}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:49:40 [  0.78h] INFO  | v28_active_t2 +50 (3.7s each, about 0 min for the 0 left)  last c10|resnet20|TREMOR@once2500|OARS-HSJA|56: {'best': 1.8029, 'succ': False, 'rejected': 2752, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.2 h
+12-09 22:49:40 [  0.78h] INFO  | v28_ablation_t2: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:49:40 [  0.78h] INFO  | v28_active_t3: 100 jobs for this process, 0 done or given up, tiers 3:100
+12-09 22:49:44 [  0.78h] INFO  | v28_active_t3 +1 (4.3s each, about 7 min for the 99 left)  last c10|resnet20|TREMOR@fine|OARS-HSJA|2: {'best': 2.618, 'succ': False, 'rejected': 4453, 'n': 5000, 'init_n': 26}  GPU 3.3/24 GiB  time left 26.2 h
+12-09 22:57:27 [  0.91h] INFO  | v28_active_t3 +25 (18.7s each, about 23 min for the 75 left)  last c10|resnet20|TREMOR@fine|Sybil+interleave|14: {'best': 5.2166, 'succ': False, 'rejected': 4973, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 26.1 h
+12-09 23:04:30 [  1.03h] INFO  | v28_active_t3 +50 (17.8s each, about 15 min for the 50 left)  last c10|resnet20|TREMOR@fine|OARS+subspace|26: {'best': 2.3918, 'succ': False, 'rejected': 487, 'n': 5000, 'init_n': 23}  GPU 3.3/24 GiB  time left 26.0 h
+12-09 23:12:49 [  1.16h] INFO  | v28_active_t3 +75 (18.5s each, about 8 min for the 25 left)  last c10|resnet20|TREMOR@fine|Sybil+interleave|44: {'best': 9.5167, 'succ': False, 'rejected': 4973, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 25.9 h
+12-09 23:19:49 [  1.28h] INFO  | v28_active_t3 +100 (18.1s each, about 0 min for the 0 left)  last c10|resnet20|TREMOR@fine|OARS+subspace|56: {'best': 3.1354, 'succ': False, 'rejected': 3545, 'n': 5000, 'init_n': 20}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:19:49 [  1.28h] INFO  | v28_ablation_t3: 0 jobs for this process, 0 done or given up, tiers 
+12-09 23:19:49 [  1.28h] INFO  | v28_active_t4: 10 jobs for this process, 0 done or given up, tiers 4:10
+12-09 23:19:53 [  1.28h] INFO  | v28_active_t4 +1 (3.4s each, about 1 min for the 9 left)  last c10|resnet20|TREMOR@strict|OARS-HSJA|2: {'best': 1.5816, 'succ': False, 'rejected': 3013, 'n': 5000, 'init_n': 26}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:20:30 [  1.29h] INFO  | v28_ablation_t4: 152 jobs for this process, 0 done or given up, tiers 4:152
+12-09 23:20:34 [  1.29h] INFO  | v28_ablation_t4 +1 (3.1s each, about 8 min for the 151 left)  last c10|no label condition|2: {'best': 0.4373, 'succ': True, 'rejected': 2339, 'n': 5000, 'init_n': 20}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:22:17 [  1.32h] INFO  | v28_ablation_t4 +25 (4.3s each, about 9 min for the 127 left)  last c10|pixels instead of phi|8: {'best': 3.0314, 'succ': False, 'rejected': 4988, 'n': 5000, 'init_n': 32}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:24:00 [  1.35h] INFO  | v28_ablation_t4 +50 (4.2s each, about 7 min for the 102 left)  last c10|k=12|14: {'best': 2.4497, 'succ': False, 'rejected': 4974, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:25:46 [  1.38h] INFO  | v28_ablation_t4 +75 (4.2s each, about 5 min for the 77 left)  last c10|reject only|20: {'best': 2.2016, 'succ': False, 'rejected': 431, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:27:18 [  1.41h] INFO  | v28_ablation_t4 +100 (4.1s each, about 4 min for the 52 left)  last c10|pixels instead of phi@fine|32: {'best': 2.2109, 'succ': False, 'rejected': 4989, 'n': 5000, 'init_n': 35}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:28:53 [  1.43h] INFO  | v28_ablation_t4 +125 (4.0s each, about 2 min for the 27 left)  last c10|k=12@fine|38: {'best': 4.3253, 'succ': False, 'rejected': 4327, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:30:22 [  1.46h] INFO  | v28_ablation_t4 +150 (3.9s each, about 0 min for the 2 left)  last c10|sketch d=256|44: {'best': 1.3769, 'succ': False, 'rejected': 1622, 'n': 5000, 'init_n': 20}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:30:27 [  1.46h] INFO  | v28_active_t5: 80 jobs for this process, 0 done or given up, tiers 5:80
+12-09 23:31:17 [  1.47h] INFO  | v28_active_t5 +1 (50.1s each, about 1.1 h for the 79 left)  last c10|resnet20|TREMOR|OARS-Boundary|2: {'best': 3.965, 'succ': False, 'rejected': 97, 'n': 5000, 'init_n': 10}  GPU 3.3/24 GiB  time left 25.5 h
+12-09 23:39:51 [  1.61h] INFO  | v28_active_t5 +25 (22.5s each, about 21 min for the 55 left)  last c10|resnet20|TREMOR|OARS-Boundary|20: {'best': 2.8543, 'succ': False, 'rejected': 12, 'n': 5000, 'init_n': 10}  GPU 3.3/24 GiB  time left 25.4 h
+12-09 23:49:41 [  1.78h] INFO  | v28_active_t5 +50 (23.1s each, about 12 min for the 30 left)  last c10|resnet20|TREMOR|OARS-RayS|38: {'best': 0.1567, 'succ': False, 'rejected': 1640, 'n': 5000, 'init_n': 13}  GPU 3.3/24 GiB  time left 25.2 h
+12-09 23:58:18 [  1.92h] INFO  | v28_active_t5 +75 (22.3s each, about 2 min for the 5 left)  last c10|resnet20|TREMOR|Sybil+interleave|56: {'best': 3.152, 'succ': False, 'rejected': 4937, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 25.1 h
+12-09 23:59:10 [  1.94h] INFO  | v28_ablation_t5: 0 jobs for this process, 0 done or given up, tiers 
+12-09 23:59:10 [  1.94h] INFO  | ========== v28 phase active returned after 116.1 min

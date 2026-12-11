@@ -1,0 +1,160 @@
+{
+ "v27 grid": {
+  "thr": 0.98,
+  "witness_only": {
+   "NAT_te": {
+    "n": 5000,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "REUP_te": {
+    "n": 3653,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "VID_te": {
+    "n": 4800,
+    "rejected": 0.43750000000000006,
+    "users": 3.6666666666666665,
+    "epicenters": 0
+   },
+   "FINE_te": {
+    "n": 6300,
+    "rejected": 1.1111111111111112,
+    "users": 9.333333333333334,
+    "epicenters": 0
+   },
+   "EXPL_te": {
+    "n": 17450,
+    "rejected": 0.06303724928366762,
+    "users": 6.0,
+    "epicenters": 0
+   },
+   "OPT_te": {
+    "n": 2145,
+    "rejected": 0.2331002331002331,
+    "users": 2.0,
+    "epicenters": 0
+   }
+  },
+  "with_quarantine": {
+   "NAT_te": {
+    "n": 5000,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "REUP_te": {
+    "n": 3653,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "VID_te": {
+    "n": 4800,
+    "rejected": 0.8541666666666666,
+    "users": 3.6666666666666665,
+    "epicenters": 21
+   },
+   "FINE_te": {
+    "n": 6300,
+    "rejected": 1.8888888888888888,
+    "users": 9.666666666666666,
+    "epicenters": 70
+   },
+   "EXPL_te": {
+    "n": 17450,
+    "rejected": 0.24641833810888253,
+    "users": 10.0,
+    "epicenters": 11
+   },
+   "OPT_te": {
+    "n": 2145,
+    "rejected": 0.32634032634032634,
+    "users": 3.0,
+    "epicenters": 5
+   }
+  }
+ },
+ "fine grid": {
+  "thr": 0.9730000000000001,
+  "witness_only": {
+   "NAT_te": {
+    "n": 5000,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "REUP_te": {
+    "n": 3653,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "VID_te": {
+    "n": 4800,
+    "rejected": 0.8958333333333334,
+    "users": 6.0,
+    "epicenters": 0
+   },
+   "FINE_te": {
+    "n": 6300,
+    "rejected": 2.158730158730159,
+    "users": 14.0,
+    "epicenters": 0
+   },
+   "EXPL_te": {
+    "n": 17450,
+    "rejected": 0.3209169054441261,
+    "users": 22.0,
+    "epicenters": 0
+   },
+   "OPT_te": {
+    "n": 2145,
+    "rejected": 0.5128205128205128,
+    "users": 5.0,
+    "epicenters": 0
+   }
+  },
+  "with_quarantine": {
+   "NAT_te": {
+    "n": 5000,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "REUP_te": {
+    "n": 3653,
+    "rejected": 0.0,
+    "users": 0.0,
+    "epicenters": 0
+   },
+   "VID_te": {
+    "n": 4800,
+    "rejected": 2.25,
+    "users": 6.666666666666667,
+    "epicenters": 43
+   },
+   "FINE_te": {
+    "n": 6300,
+    "rejected": 4.714285714285714,
+    "users": 17.0,
+    "epicenters": 136
+   },
+   "EXPL_te": {
+    "n": 17450,
+    "rejected": 1.0315186246418337,
+    "users": 28.0,
+    "epicenters": 56
+   },
+   "OPT_te": {
+    "n": 2145,
+    "rejected": 0.6526806526806527,
+    "users": 7.0,
+    "epicenters": 11
+   }
+  }
+ }
+}

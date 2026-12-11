@@ -9,11 +9,14 @@ code/tremor_experiments.ipynb   every GPU experiment, from data to the paper's t
 code/tools/                     rebuild the tables, numbers and figures from a result folder
 code/pilot/                     the CPU pilot of Section 4, with its outputs in code/pilot/out
 figures/                        the code that draws the real-image figures
-results/run_20261211/           the finished run behind every table and number of the paper
+results/run_20261211/           the main run behind the tables and numbers of the paper
 results/run_20261202_channels/  the per-query measurements behind the evidence and channel figures
-results/run_20261209/           an earlier run, kept for its recorded real-image queries (Figures 1 and 8)
+results/run_20261209/           an earlier run, kept for its recorded real-image queries (Figures 1 and 7)
 code/tremor_v28_quick.ipynb     the replay of the full policy and the center sketch of Appendix D.8
-results/run_v28_quick/          the results of that notebook (Table 17 and the center-sketch numbers)
+results/run_v28_quick/          the results of that notebook (Table 16 and the center-sketch numbers)
+code/v28_supplement/            a supplementary run with the Sign-OPT start of the reference implementation
+results/run_v28_20261210/       its results (the None column and Sign-OPT row of Tables 3 and 5, Table 2 on
+                                CIFAR-10, Table 4, the ablations and the other measurements listed in its README)
 paper/paper_submission.pdf      the paper
 ```
 
@@ -52,13 +55,14 @@ of the tables. `passive_*.json` hold the calibration and detection of every dete
 victim, `coupling/` the decision-noise, frontier and precision-floor measurements, and
 `paper_artifacts/` the tables and numbers as the paper prints them.
 `paper_artifacts/ci_table.txt` gives k/n and a 95% Wilson interval for every cell of the adaptive tables
-(Tables 3 and 6), and `paper_artifacts/cells.json` holds the same numbers as JSON. `claims_report.md` is the
+(Tables 3 and 5), and `paper_artifacts/cells.json` holds the same numbers as JSON. The None column and the
+Sign-OPT row of those tables come from `results/run_v28_20261210`, whose `v28_report.md` gives k/n and the same intervals. `claims_report.md` is the
 output of the second command above. The `DONE_*` files mark the stages that finished.
 
 ## The earlier run in `results/run_20261209`
 
 `visuals/` holds real recorded queries, with the source image, the best adversarial example at a
 ladder of query counts, and per-query labels and margins in the npz files. `visuals_v18_3/` holds
-the recorded queries of an earlier run of the notebook, which Figure 1 and some rows of Figure 8
+the recorded queries of an earlier run of the notebook, which Figure 1 and some rows of Figure 7
 use. `figures/figs_imagenet_v34.py` redraws both figures from these two folders. The numbers of the
-paper come from `results/run_20261211`.
+paper come from `results/run_20261211` and `results/run_v28_20261210`.

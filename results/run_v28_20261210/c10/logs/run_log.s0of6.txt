@@ -1,0 +1,65 @@
+12-09 19:30:31 [  0.00h] INFO  | ========== v28 phase s2 starts; 29.56 h left
+12-09 19:30:31 [  0.00h] INFO  | v28_s2: 76 jobs for this process, 0 done or given up, tiers 0:12, 1:4, 2:60
+12-09 19:30:43 [  0.00h] INFO  | v28_s2 +1 (11.9s each, about 15 min for the 75 left)  last c10|resnet56|HSJA|0: {'n': 5000, 'best': 0.2787, 'succ': True, 'init_n': 19}  GPU 1.2/24 GiB  time left 29.6 h
+12-09 19:34:36 [  0.07h] INFO  | v28_s2 +10 (24.5s each, about 27 min for the 66 left)  last c10|resnet20|SignOPT|42: {'n': 5000, 'best': 0.2076, 'succ': True, 'init_n': 133}  GPU 1.2/24 GiB  time left 29.5 h
+12-09 19:41:25 [  0.18h] INFO  | v28_s2 +20 (32.7s each, about 31 min for the 56 left)  last c10|resnet20|SurFree|0: {'n': 5000, 'best': 1.4329, 'succ': False, 'init_n': 11}  GPU 1.2/24 GiB  time left 29.4 h
+12-09 19:53:03 [  0.38h] INFO  | v28_s2 +30 (45.1s each, about 35 min for the 46 left)  last c10|resnet20|Boundary|12: {'n': 5000, 'best': 14.2278, 'succ': False, 'init_n': 8}  GPU 1.2/24 GiB  time left 29.2 h
+12-09 20:04:24 [  0.57h] INFO  | v28_s2 +40 (50.8s each, about 30 min for the 36 left)  last c10|resnet20|SubHSJA|18: {'n': 5000, 'best': 0.0657, 'succ': True, 'init_n': 19}  GPU 1.2/24 GiB  time left 29.0 h
+12-09 20:04:24 [  0.57h] ERROR | v28 phase s2 failed: [Errno 2] No such file or directory: '/workspace/tremor/tremor_runs_v28_c10/status.json.tmp' -> '/workspace/tremor/tremor_runs_v28_c10/status.json'
+Traceback (most recent call last):
+  File "/workspace/tremor/tremor_runs_v28_c10/tremor_v28_script.py", line 6032, in <module>
+    _fn()
+  File "/workspace/tremor/tremor_runs_v28_c10/tremor_v28_script.py", line 5331, in phase_s2
+    led = run_jobs("v28_s2", Ledger(OUT / "traces" / "ledger.jsonl"), _s2_jobs(), _s2_run, every=10)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tremor/tremor_runs_v28_c10/tremor_v28_script.py", line 5249, in run_jobs
+    status(stage, done=n_new, todo=len(todo), tier=q["tier"], last=q["key"])
+  File "/workspace/tremor/tremor_runs_v28_c10/tremor_v28_script.py", line 102, in status
+    os.replace(tmp, OUT / "status.json")
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/tremor/tremor_runs_v28_c10/status.json.tmp' -> '/workspace/tremor/tremor_runs_v28_c10/status.json'
+
+12-09 22:02:54 [  0.00h] INFO  | ========== v28 phase active starts; 27.02 h left
+12-09 22:02:54 [  0.00h] INFO  | v28_active_t0: 100 jobs for this process, 0 done or given up, tiers 0:100
+12-09 22:02:57 [  0.00h] INFO  | v28_active_t0 +1 (2.8s each, about 5 min for the 99 left)  last c10|resnet20|None|OARS-SignOPT|0: {'best': 0.2559, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 156}  GPU 0.1/24 GiB  time left 27.0 h
+12-09 22:03:45 [  0.02h] INFO  | GWAD-style classifier for c10/resnet20 trained on 3789 benign and 49950 attack windows
+12-09 22:06:07 [  0.05h] INFO  | v28_active_t0 +25 (7.7s each, about 10 min for the 75 left)  last c10|resnet20|PIHA|OARS-SignOPT|12: {'best': 9.7992, 'succ': False, 'rejected': 4929, 'n': 5000, 'init_n': 604}  GPU 1.0/24 GiB  time left 27.0 h
+12-09 22:09:52 [  0.12h] INFO  | v28_active_t0 +50 (8.4s each, about 7 min for the 50 left)  last c10|resnet20|Label-only|OARS-SignOPT|24: {'best': 1.8551, 'succ': False, 'rejected': 3675, 'n': 5000, 'init_n': 254}  GPU 1.0/24 GiB  time left 26.9 h
+12-09 22:12:59 [  0.17h] INFO  | v28_active_t0 +75 (8.1s each, about 3 min for the 25 left)  last c10|resnet20|PIHA|OARS-SignOPT|42: {'best': 1.9255, 'succ': False, 'rejected': 4983, 'n': 5000, 'init_n': 634}  GPU 1.0/24 GiB  time left 26.8 h
+12-09 22:16:03 [  0.22h] INFO  | v28_active_t0 +100 (7.9s each, about 0 min for the 0 left)  last c10|resnet20|Label-only|OARS-SignOPT|54: {'best': 3.2601, 'succ': False, 'rejected': 23, 'n': 5000, 'init_n': 139}  GPU 1.0/24 GiB  time left 26.8 h
+12-09 22:16:03 [  0.22h] INFO  | v28_ablation_t0: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:16:03 [  0.22h] INFO  | v28_active_t1: 110 jobs for this process, 0 done or given up, tiers 1:110
+12-09 22:16:05 [  0.22h] INFO  | v28_active_t1 +1 (2.0s each, about 4 min for the 109 left)  last c10|resnet20|None|OARS-HSJA|0: {'best': 0.3169, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 1.0/24 GiB  time left 26.8 h
+12-09 22:23:17 [  0.34h] INFO  | v28_active_t1 +25 (17.4s each, about 25 min for the 85 left)  last c10|resnet20|None|OARS-RayS|12: {'best': 0.0213, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 13}  GPU 3.2/24 GiB  time left 26.7 h
+12-09 22:30:05 [  0.45h] INFO  | v28_active_t1 +50 (16.8s each, about 17 min for the 60 left)  last c10|resnet20|None|Feature blinding|24: {'best': 0.6915, 'succ': False, 'rejected': 0, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 26.6 h
+12-09 22:36:20 [  0.56h] INFO  | v28_active_t1 +75 (16.2s each, about 9 min for the 35 left)  last c10|resnet20|None|OARS+subspace|36: {'best': 0.3257, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.5 h
+12-09 22:43:36 [  0.68h] INFO  | v28_active_t1 +100 (16.5s each, about 3 min for the 10 left)  last c10|resnet20|None|OARS-HSJA|54: {'best': 0.1788, 'succ': True, 'rejected': 0, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:46:45 [  0.73h] INFO  | v28_ablation_t1: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:46:45 [  0.73h] INFO  | v28_active_t2: 50 jobs for this process, 0 done or given up, tiers 2:50
+12-09 22:46:48 [  0.73h] INFO  | v28_active_t2 +1 (3.2s each, about 3 min for the 49 left)  last c10|resnet20|TREMOR|OARS-HSJA|0: {'best': 1.2161, 'succ': False, 'rejected': 2492, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:48:27 [  0.76h] INFO  | v28_active_t2 +25 (4.1s each, about 2 min for the 25 left)  last c10|resnet20|TREMOR@once2500|OARS-HSJA|24: {'best': 0.9909, 'succ': False, 'rejected': 3895, 'n': 5000, 'init_n': 29}  GPU 3.3/24 GiB  time left 26.3 h
+12-09 22:49:49 [  0.78h] INFO  | v28_active_t2 +50 (3.7s each, about 0 min for the 0 left)  last c10|resnet20|TREMOR@once2500|OARS-HSJA|54: {'best': 2.1218, 'succ': False, 'rejected': 462, 'n': 5000, 'init_n': 20}  GPU 3.3/24 GiB  time left 26.2 h
+12-09 22:49:49 [  0.78h] INFO  | v28_ablation_t2: 0 jobs for this process, 0 done or given up, tiers 
+12-09 22:49:49 [  0.78h] INFO  | v28_active_t3: 100 jobs for this process, 0 done or given up, tiers 3:100
+12-09 22:49:53 [  0.78h] INFO  | v28_active_t3 +1 (3.8s each, about 6 min for the 99 left)  last c10|resnet20|TREMOR@fine|OARS-HSJA|0: {'best': 1.3323, 'succ': False, 'rejected': 1532, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 26.2 h
+12-09 22:57:45 [  0.92h] INFO  | v28_active_t3 +25 (19.0s each, about 24 min for the 75 left)  last c10|resnet20|TREMOR@fine|Sybil+interleave|12: {'best': 27.608, 'succ': False, 'rejected': 4958, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 26.1 h
+12-09 23:05:32 [  1.04h] INFO  | v28_active_t3 +50 (18.8s each, about 16 min for the 50 left)  last c10|resnet20|TREMOR@fine|OARS+subspace|24: {'best': 3.1094, 'succ': False, 'rejected': 412, 'n': 5000, 'init_n': 26}  GPU 3.3/24 GiB  time left 26.0 h
+12-09 23:13:50 [  1.18h] INFO  | v28_active_t3 +75 (19.2s each, about 8 min for the 25 left)  last c10|resnet20|TREMOR@fine|Sybil+interleave|42: {'best': 2.8275, 'succ': False, 'rejected': 4971, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 25.8 h
+12-09 23:20:45 [  1.30h] INFO  | v28_active_t3 +100 (18.6s each, about 0 min for the 0 left)  last c10|resnet20|TREMOR@fine|OARS+subspace|54: {'best': 2.5421, 'succ': False, 'rejected': 1185, 'n': 5000, 'init_n': 20}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:20:45 [  1.30h] INFO  | v28_ablation_t3: 0 jobs for this process, 0 done or given up, tiers 
+12-09 23:20:45 [  1.30h] INFO  | v28_active_t4: 10 jobs for this process, 0 done or given up, tiers 4:10
+12-09 23:20:49 [  1.30h] INFO  | v28_active_t4 +1 (3.4s each, about 1 min for the 9 left)  last c10|resnet20|TREMOR@strict|OARS-HSJA|0: {'best': 1.2724, 'succ': False, 'rejected': 2293, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:21:22 [  1.31h] INFO  | v28_ablation_t4: 171 jobs for this process, 0 done or given up, tiers 4:171
+12-09 23:21:25 [  1.31h] INFO  | v28_ablation_t4 +1 (3.2s each, about 9 min for the 170 left)  last c10|no label condition|0: {'best': 0.5474, 'succ': False, 'rejected': 2166, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:22:59 [  1.34h] INFO  | v28_ablation_t4 +25 (3.9s each, about 9 min for the 146 left)  last c10|pixels instead of phi|6: {'best': 5.2142, 'succ': False, 'rejected': 4986, 'n': 5000, 'init_n': 26}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:24:39 [  1.36h] INFO  | v28_ablation_t4 +50 (3.9s each, about 8 min for the 121 left)  last c10|k=12|12: {'best': 8.8701, 'succ': False, 'rejected': 4883, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.7 h
+12-09 23:26:17 [  1.39h] INFO  | v28_ablation_t4 +75 (3.9s each, about 6 min for the 96 left)  last c10|reject only|18: {'best': 0.5702, 'succ': False, 'rejected': 1045, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:27:55 [  1.42h] INFO  | v28_ablation_t4 +100 (3.9s each, about 5 min for the 71 left)  last c10|pixels instead of phi@fine|30: {'best': 2.6924, 'succ': False, 'rejected': 4988, 'n': 5000, 'init_n': 32}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:29:37 [  1.45h] INFO  | v28_ablation_t4 +125 (4.0s each, about 3 min for the 46 left)  last c10|k=12@fine|36: {'best': 3.3406, 'succ': False, 'rejected': 4686, 'n': 5000, 'init_n': 17}  GPU 3.3/24 GiB  time left 25.6 h
+12-09 23:31:13 [  1.47h] INFO  | v28_ablation_t4 +150 (3.9s each, about 1 min for the 21 left)  last c10|sketch d=256|42: {'best': 2.0213, 'succ': False, 'rejected': 402, 'n': 5000, 'init_n': 23}  GPU 3.3/24 GiB  time left 25.5 h
+12-09 23:32:35 [  1.50h] INFO  | v28_active_t5: 80 jobs for this process, 0 done or given up, tiers 5:80
+12-09 23:33:27 [  1.51h] INFO  | v28_active_t5 +1 (51.1s each, about 1.1 h for the 79 left)  last c10|resnet20|TREMOR|OARS-Boundary|0: {'best': 2.8834, 'succ': False, 'rejected': 12, 'n': 5000, 'init_n': 10}  GPU 3.3/24 GiB  time left 25.5 h
+12-09 23:41:52 [  1.65h] INFO  | v28_active_t5 +25 (22.2s each, about 20 min for the 55 left)  last c10|resnet20|TREMOR|OARS-Boundary|18: {'best': 0.2818, 'succ': True, 'rejected': 40, 'n': 5000, 'init_n': 10}  GPU 3.3/24 GiB  time left 25.4 h
+12-09 23:50:49 [  1.80h] INFO  | v28_active_t5 +50 (21.9s each, about 11 min for the 30 left)  last c10|resnet20|TREMOR|OARS-RayS|36: {'best': 0.0811, 'succ': False, 'rejected': 3555, 'n': 5000, 'init_n': 13}  GPU 3.3/24 GiB  time left 25.2 h
+12-09 23:58:46 [  1.93h] INFO  | v28_active_t5 +75 (20.9s each, about 2 min for the 5 left)  last c10|resnet20|TREMOR|Sybil+interleave|54: {'best': 4.545, 'succ': False, 'rejected': 4952, 'n': 5000, 'init_n': 19}  GPU 3.3/24 GiB  time left 25.1 h
+12-09 23:59:32 [  1.94h] INFO  | v28_ablation_t5: 0 jobs for this process, 0 done or given up, tiers 
+12-09 23:59:32 [  1.94h] INFO  | ========== v28 phase active returned after 116.6 min

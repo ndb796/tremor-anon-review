@@ -1,0 +1,297 @@
+12-09 19:04:01 [  0.00h] INFO  | ====================================================================================================
+12-09 19:04:01 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #1
+12-09 19:04:01 [  0.00h] INFO  | budget 30.0 h for THIS session (started Wed Dec  9 19:04:01 2026); time left 30.00 h
+12-09 19:04:01 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.8 h, S3_passive by 8.7 h, S3c_consistency by 8.8 h, S3v_visuals by 9.1 h, S4_active by 22.6 h, S4b_surrogate by 23.2 h, S5_coupling by 24.1 h, S6_ablation by 26.5 h, S4x_extend by 28.6 h, S7_cost by 28.9 h, S8_report by 30.0 h
+12-09 19:04:05 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 23.1 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:04:05 [  0.00h] INFO  | ========== v28 phase prep starts; 30.00 h left
+12-09 19:04:05 [  0.00h] INFO  | downloading https://github.com/chenyaofo/pytorch-cifar-models/releases/download/resnet/cifar10_resnet20-4118986f.pt
+12-09 19:04:06 [  0.00h] INFO  | model ready c10/resnet20  params 0.3M
+12-09 19:04:06 [  0.00h] INFO  | downloading https://github.com/chenyaofo/pytorch-cifar-models/releases/download/resnet/cifar10_resnet56-187c023a.pt
+12-09 19:04:07 [  0.00h] INFO  | model ready c10/resnet56  params 0.9M
+12-09 19:04:07 [  0.00h] INFO  | downloading https://github.com/chenyaofo/pytorch-cifar-models/releases/download/vgg/cifar10_vgg13_bn-c01e4a43.pt
+12-09 19:04:08 [  0.00h] INFO  | model ready c10/vgg13_bn  params 9.9M
+12-09 19:04:25 [  0.01h] INFO  | encoder sd epoch 1/30 loss 4.014 (17s)
+12-09 19:04:42 [  0.01h] INFO  | encoder sd epoch 2/30 loss 3.222 (33s)
+12-09 19:04:58 [  0.02h] INFO  | encoder sd epoch 3/30 loss 3.040 (49s)
+12-09 19:05:14 [  0.02h] INFO  | encoder sd epoch 4/30 loss 2.938 (66s)
+12-09 19:05:31 [  0.03h] INFO  | encoder sd epoch 5/30 loss 2.879 (82s)
+12-09 19:05:47 [  0.03h] INFO  | encoder sd epoch 6/30 loss 2.828 (98s)
+12-09 19:06:03 [  0.03h] INFO  | encoder sd epoch 7/30 loss 2.788 (115s)
+12-09 19:06:20 [  0.04h] INFO  | encoder sd epoch 8/30 loss 2.756 (131s)
+12-09 19:06:36 [  0.04h] INFO  | encoder sd epoch 9/30 loss 2.739 (147s)
+12-09 19:06:52 [  0.05h] INFO  | encoder sd epoch 10/30 loss 2.708 (163s)
+12-09 19:07:08 [  0.05h] INFO  | encoder sd epoch 11/30 loss 2.689 (180s)
+12-09 19:07:25 [  0.06h] INFO  | encoder sd epoch 12/30 loss 2.676 (196s)
+12-09 19:07:41 [  0.06h] INFO  | encoder sd epoch 13/30 loss 2.656 (212s)
+12-09 19:07:57 [  0.07h] INFO  | encoder sd epoch 14/30 loss 2.643 (228s)
+12-09 19:08:13 [  0.07h] INFO  | encoder sd epoch 15/30 loss 2.626 (245s)
+12-09 19:08:30 [  0.07h] INFO  | encoder sd epoch 16/30 loss 2.611 (261s)
+12-09 19:08:46 [  0.08h] INFO  | encoder sd epoch 17/30 loss 2.600 (277s)
+12-09 19:09:02 [  0.08h] INFO  | encoder sd epoch 18/30 loss 2.585 (294s)
+12-09 19:09:18 [  0.09h] INFO  | encoder sd epoch 19/30 loss 2.573 (310s)
+12-09 19:09:35 [  0.09h] INFO  | encoder sd epoch 20/30 loss 2.561 (326s)
+12-09 19:09:51 [  0.10h] INFO  | encoder sd epoch 21/30 loss 2.553 (343s)
+12-09 19:10:08 [  0.10h] INFO  | encoder sd epoch 22/30 loss 2.545 (359s)
+12-09 19:10:24 [  0.11h] INFO  | encoder sd epoch 23/30 loss 2.538 (375s)
+12-09 19:10:40 [  0.11h] INFO  | encoder sd epoch 24/30 loss 2.530 (392s)
+12-09 19:10:57 [  0.12h] INFO  | encoder sd epoch 25/30 loss 2.524 (408s)
+12-09 19:11:13 [  0.12h] INFO  | encoder sd epoch 26/30 loss 2.520 (424s)
+12-09 19:11:29 [  0.12h] INFO  | encoder sd epoch 27/30 loss 2.514 (441s)
+12-09 19:11:46 [  0.13h] INFO  | encoder sd epoch 28/30 loss 2.513 (457s)
+12-09 19:12:02 [  0.13h] INFO  | encoder sd epoch 29/30 loss 2.510 (473s)
+12-09 19:12:18 [  0.14h] INFO  | encoder sd epoch 30/30 loss 2.510 (490s)
+12-09 19:12:53 [  0.15h] INFO  | encoder adv epoch 1/30 loss 5.695 (35s)
+12-09 19:13:28 [  0.16h] INFO  | encoder adv epoch 2/30 loss 4.955 (69s)
+12-09 19:14:03 [  0.17h] INFO  | encoder adv epoch 3/30 loss 4.314 (104s)
+12-09 19:14:37 [  0.18h] INFO  | encoder adv epoch 4/30 loss 3.949 (138s)
+12-09 19:15:12 [  0.19h] INFO  | encoder adv epoch 5/30 loss 3.753 (173s)
+12-09 19:15:46 [  0.20h] INFO  | encoder adv epoch 6/30 loss 3.631 (207s)
+12-09 19:16:21 [  0.21h] INFO  | encoder adv epoch 7/30 loss 3.560 (242s)
+12-09 19:16:56 [  0.22h] INFO  | encoder adv epoch 8/30 loss 3.503 (277s)
+12-09 19:17:30 [  0.22h] INFO  | encoder adv epoch 9/30 loss 3.461 (311s)
+12-09 19:18:05 [  0.23h] INFO  | encoder adv epoch 10/30 loss 3.423 (346s)
+12-09 19:18:40 [  0.24h] INFO  | encoder adv epoch 11/30 loss 3.385 (381s)
+12-09 19:19:14 [  0.25h] INFO  | encoder adv epoch 12/30 loss 3.358 (415s)
+12-09 19:19:49 [  0.26h] INFO  | encoder adv epoch 13/30 loss 3.340 (450s)
+12-09 19:20:23 [  0.27h] INFO  | encoder adv epoch 14/30 loss 3.317 (484s)
+12-09 19:20:58 [  0.28h] INFO  | encoder adv epoch 15/30 loss 3.292 (519s)
+12-09 19:21:32 [  0.29h] INFO  | encoder adv epoch 16/30 loss 3.276 (553s)
+12-09 19:22:07 [  0.30h] INFO  | encoder adv epoch 17/30 loss 3.253 (588s)
+12-09 19:22:42 [  0.31h] INFO  | encoder adv epoch 18/30 loss 3.235 (623s)
+12-09 19:23:16 [  0.32h] INFO  | encoder adv epoch 19/30 loss 3.214 (657s)
+12-09 19:23:51 [  0.33h] INFO  | encoder adv epoch 20/30 loss 3.205 (692s)
+12-09 19:24:25 [  0.34h] INFO  | encoder adv epoch 21/30 loss 3.195 (726s)
+12-09 19:25:00 [  0.35h] INFO  | encoder adv epoch 22/30 loss 3.184 (761s)
+12-09 19:25:34 [  0.36h] INFO  | encoder adv epoch 23/30 loss 3.175 (795s)
+12-09 19:26:09 [  0.37h] INFO  | encoder adv epoch 24/30 loss 3.160 (830s)
+12-09 19:26:44 [  0.38h] INFO  | encoder adv epoch 25/30 loss 3.156 (865s)
+12-09 19:27:18 [  0.39h] INFO  | encoder adv epoch 26/30 loss 3.146 (899s)
+12-09 19:27:53 [  0.40h] INFO  | encoder adv epoch 27/30 loss 3.145 (934s)
+12-09 19:28:27 [  0.41h] INFO  | encoder adv epoch 28/30 loss 3.142 (968s)
+12-09 19:29:02 [  0.42h] INFO  | encoder adv epoch 29/30 loss 3.139 (1003s)
+12-09 19:29:36 [  0.43h] INFO  | encoder adv epoch 30/30 loss 3.135 (1038s)
+12-09 19:29:37 [  0.43h] INFO  | accuracy c10/resnet20: 0.9200 on 1000 held-out images
+12-09 19:29:39 [  0.43h] INFO  | attack sources c10/resnet20: 100 available, 60 needed
+12-09 19:29:50 [  0.43h] INFO  | LOOKALIKE c10 built in 10s: NAT_cal=5000, REUP_cal=2233, VID_cal=3200, NAT_te=5000, REUP_te=3653, VID_te=4800, FINE_te=6300, EXPL_te=17450, OPT_te=2152
+12-09 19:29:53 [  0.43h] INFO  | benign c10/resnet20/NAT_cal: 5000 queries, 986 users, median margin 10.48, label changes between consecutive queries 0.899
+12-09 19:29:54 [  0.43h] INFO  | benign c10/resnet20/REUP_cal: 2233 queries, 600 users, median margin 8.43, label changes between consecutive queries 0.897
+12-09 19:29:56 [  0.43h] INFO  | benign c10/resnet20/VID_cal: 3200 queries, 200 users, median margin 6.68, label changes between consecutive queries 0.880
+12-09 19:29:58 [  0.43h] INFO  | benign c10/resnet20/NAT_te: 5000 queries, 990 users, median margin 10.05, label changes between consecutive queries 0.898
+12-09 19:30:00 [  0.43h] INFO  | benign c10/resnet20/REUP_te: 3653 queries, 1000 users, median margin 7.35, label changes between consecutive queries 0.894
+12-09 19:30:03 [  0.43h] INFO  | benign c10/resnet20/VID_te: 4800 queries, 300 users, median margin 5.75, label changes between consecutive queries 0.885
+12-09 19:30:07 [  0.44h] INFO  | benign c10/resnet20/FINE_te: 6300 queries, 300 users, median margin 2.51, label changes between consecutive queries 0.827
+12-09 19:30:18 [  0.44h] INFO  | benign c10/resnet20/EXPL_te: 17450 queries, 50 users, median margin 3.07, label changes between consecutive queries 0.832
+12-09 19:30:25 [  0.44h] INFO  | benign c10/resnet20/OPT_te: 2145 queries, 100 users, median margin 1.76, label changes between consecutive queries 0.856
+12-09 19:30:25 [  0.44h] INFO  | stage S1_benign marked done {}
+12-09 19:30:25 [  0.44h] INFO  | v28 phase prep finished {}
+12-09 19:30:25 [  0.44h] INFO  | ========== v28 phase prep returned after 26.3 min
+12-09 19:30:27 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:27 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #2
+12-09 19:30:27 [  0.00h] INFO  | budget 29.559 h for THIS session (started Wed Dec  9 19:30:27 2026); time left 29.56 h
+12-09 19:30:27 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:31 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 23.1 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:30:31 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:31 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #3
+12-09 19:30:31 [  0.00h] INFO  | budget 29.558 h for THIS session (started Wed Dec  9 19:30:31 2026); time left 29.56 h
+12-09 19:30:31 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:35 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 21.7 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:30:35 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:35 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #4
+12-09 19:30:35 [  0.00h] INFO  | budget 29.557 h for THIS session (started Wed Dec  9 19:30:35 2026); time left 29.56 h
+12-09 19:30:35 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:39 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 20.1 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:30:39 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:39 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #5
+12-09 19:30:39 [  0.00h] INFO  | budget 29.556 h for THIS session (started Wed Dec  9 19:30:39 2026); time left 29.56 h
+12-09 19:30:39 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:43 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 18.6 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:30:43 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:43 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #6
+12-09 19:30:43 [  0.00h] INFO  | budget 29.555 h for THIS session (started Wed Dec  9 19:30:43 2026); time left 29.55 h
+12-09 19:30:43 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:47 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 17.0 / 23.5 GiB  torch 2.8.0+cu129
+12-09 19:30:47 [  0.00h] INFO  | ====================================================================================================
+12-09 19:30:47 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #7
+12-09 19:30:47 [  0.00h] INFO  | budget 29.554 h for THIS session (started Wed Dec  9 19:30:47 2026); time left 29.55 h
+12-09 19:30:47 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.8 h, S2_traces by 7.7 h, S3_passive by 8.6 h, S3c_consistency by 8.6 h, S3v_visuals by 8.9 h, S4_active by 22.2 h, S4b_surrogate by 22.8 h, S5_coupling by 23.7 h, S6_ablation by 26.1 h, S4x_extend by 28.1 h, S7_cost by 28.4 h, S8_report by 29.6 h
+12-09 19:30:51 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 15.5 / 23.5 GiB  torch 2.8.0+cu129
+12-09 20:39:44 [  0.00h] INFO  | ====================================================================================================
+12-09 20:39:44 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #8
+12-09 20:39:44 [  0.00h] INFO  | budget 28.405 h for THIS session (started Wed Dec  9 20:39:44 2026); time left 28.40 h
+12-09 20:39:44 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.9 h, S1_benign by 1.7 h, S2_traces by 7.4 h, S3_passive by 8.2 h, S3c_consistency by 8.3 h, S3v_visuals by 8.6 h, S4_active by 21.4 h, S4b_surrogate by 21.9 h, S5_coupling by 22.8 h, S6_ablation by 25.1 h, S4x_extend by 27.0 h, S7_cost by 27.3 h, S8_report by 28.4 h
+12-09 20:39:48 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 23.1 / 23.5 GiB  torch 2.8.0+cu129
+12-09 20:39:48 [  0.00h] INFO  | ========== v28 phase s2 starts; 28.40 h left
+12-09 20:39:48 [  0.00h] INFO  | v28_s2: 450 jobs for this process, 414 done or given up, tiers 2:36
+12-09 20:39:56 [  0.00h] INFO  | v28_s2 +1 (8.6s each, about 5 min for the 35 left)  last c10|resnet20|HSJA|24: {'n': 5000, 'best': 0.0363, 'succ': True, 'init_n': 23}  GPU 1.2/24 GiB  time left 28.4 h
+12-09 20:44:53 [  0.09h] INFO  | v28_s2 +10 (30.5s each, about 13 min for the 26 left)  last c10|resnet20|SurFree|30: {'n': 5000, 'best': 1.2412, 'succ': False, 'init_n': 11}  GPU 1.2/24 GiB  time left 28.3 h
+12-09 20:50:04 [  0.17h] INFO  | v28_s2 +20 (30.8s each, about 8 min for the 16 left)  last c10|resnet20|Boundary|42: {'n': 5000, 'best': 2.414, 'succ': False, 'init_n': 8}  GPU 1.2/24 GiB  time left 28.2 h
+12-09 20:55:06 [  0.26h] INFO  | v28_s2 +30 (30.6s each, about 3 min for the 6 left)  last c10|resnet20|SubHSJA|48: {'n': 5000, 'best': 1.1608, 'succ': False, 'init_n': 19}  GPU 1.2/24 GiB  time left 28.1 h
+12-09 20:58:09 [  0.31h] INFO  | v28 phase s2 finished {'runs': 450}
+12-09 20:58:09 [  0.31h] INFO  | ========== v28 phase s2 returned after 18.4 min
+12-09 20:58:09 [  0.31h] INFO  | ========== v28 phase s3 starts; 28.10 h left
+12-09 20:58:20 [  0.31h] INFO  | GWAD-style classifier for c10/resnet20 trained on 3789 benign and 49950 attack windows
+12-09 20:59:41 [  0.33h] INFO  | S3 c10/resnet20 SD                             thr=0.9  FPR NAT=0.00 REUP=0.00 VID=0.00 FINE=0.00 EXPL=81.75 OPT=0.00  DR=100.0  (82s)
+12-09 21:24:57 [  0.75h] INFO  | S3 c10/resnet20 Blacklight                     thr=50  FPR NAT=0.00 REUP=0.57 VID=9.52 FINE=7.84 EXPL=38.46 OPT=5.69  DR=100.0  (1516s)
+12-09 21:25:54 [  0.77h] INFO  | S3 c10/resnet20 PIHA                           thr=0  FPR NAT=0.02 REUP=12.04 VID=41.29 FINE=35.33 EXPL=0.75 OPT=77.20  DR=100.0  (57s)
+12-09 21:26:25 [  0.78h] INFO  | S3 c10/resnet20 AdvQDet-style                  thr=1  FPR NAT=0.00 REUP=0.49 VID=1.81 FINE=1.41 EXPL=0.05 OPT=0.00  DR=99.8  (30s)
+12-09 21:30:23 [  0.84h] INFO  | S3 c10/resnet20 GWAD-style                     thr=0.2  FPR NAT=0.04 REUP=0.68 VID=1.02 FINE=4.11 EXPL=18.91 OPT=40.19  DR=100.0  (238s)
+12-09 21:49:45 [  1.17h] INFO  | S3 c10/resnet20 Lee et al.                     thr=0.1  FPR NAT=0.00 REUP=0.00 VID=0.00 FINE=0.00 EXPL=3.48 OPT=0.00  DR=97.1  (1162s)
+12-09 21:50:35 [  1.18h] INFO  | S3 c10/resnet20 Margin test                    thr=0.0925642  FPR NAT=0.32 REUP=0.74 VID=1.29 FINE=2.32 EXPL=2.05 OPT=4.43  DR=100.0  (51s)
+12-09 21:51:16 [  1.19h] INFO  | S3 c10/resnet20 Label-only                     thr=5  FPR NAT=0.08 REUP=0.03 VID=0.73 FINE=5.92 EXPL=71.13 OPT=20.56  DR=99.5  (41s)
+12-09 21:51:46 [  1.20h] INFO  | S3 c10/resnet20 TREMOR                         thr=0.98  FPR NAT=0.00 REUP=0.00 VID=0.44 FINE=1.11 EXPL=0.06 OPT=0.23  DR=99.8  (29s)
+12-09 21:52:15 [  1.21h] INFO  | S3 c10/resnet20 no label condition             thr=0.999994  FPR NAT=0.00 REUP=0.27 VID=1.58 FINE=1.40 EXPL=0.06 OPT=0.09  DR=96.4  (30s)
+12-09 21:52:46 [  1.22h] INFO  | S3 c10/resnet20 logits instead of phi          thr=0.98  FPR NAT=0.00 REUP=0.00 VID=0.75 FINE=2.06 EXPL=0.74 OPT=0.37  DR=99.8  (31s)
+12-09 21:53:15 [  1.23h] INFO  | S3 c10/resnet20 early layer instead of phi     thr=0.995418  FPR NAT=0.00 REUP=0.00 VID=1.46 FINE=1.24 EXPL=0.00 OPT=0.00  DR=99.5  (30s)
+12-09 21:53:46 [  1.23h] INFO  | S3 c10/resnet20 pixels instead of phi          thr=0.98  FPR NAT=0.00 REUP=0.00 VID=1.58 FINE=1.89 EXPL=0.97 OPT=42.94  DR=100.0  (30s)
+12-09 21:54:16 [  1.24h] INFO  | S3 c10/resnet20 public encoder instead of phi  thr=0.996231  FPR NAT=0.00 REUP=0.00 VID=1.67 FINE=1.65 EXPL=0.06 OPT=3.12  DR=100.0  (30s)
+12-09 21:54:47 [  1.25h] INFO  | S3 c10/resnet20 k=1                            thr=0.994431  FPR NAT=0.00 REUP=0.03 VID=1.38 FINE=1.84 EXPL=0.02 OPT=9.93  DR=100.0  (31s)
+12-09 21:55:16 [  1.26h] INFO  | S3 c10/resnet20 k=3                            thr=0.99  FPR NAT=0.00 REUP=0.00 VID=0.33 FINE=0.60 EXPL=0.00 OPT=0.42  DR=99.8  (29s)
+12-09 21:55:45 [  1.27h] INFO  | S3 c10/resnet20 k=12                           thr=0.95  FPR NAT=0.00 REUP=0.00 VID=0.71 FINE=2.56 EXPL=1.03 OPT=0.42  DR=99.8  (29s)
+12-09 21:56:14 [  1.28h] INFO  | S3 c10/resnet20 store every query              thr=0.98  FPR NAT=0.00 REUP=0.00 VID=0.44 FINE=1.11 EXPL=0.06 OPT=0.23  DR=99.8  (29s)
+12-09 21:56:41 [  1.28h] INFO  | S3 c10/resnet20 sketch d=16                    thr=0.98  FPR NAT=0.00 REUP=0.00 VID=0.52 FINE=0.86 EXPL=0.06 OPT=0.14  DR=99.8  (28s)
+12-09 21:57:10 [  1.29h] INFO  | S3 c10/resnet20 sketch d=256                   thr=0.97  FPR NAT=0.00 REUP=0.00 VID=1.10 FINE=2.40 EXPL=0.30 OPT=0.65  DR=99.8  (29s)
+12-09 21:57:10 [  1.29h] INFO  | stage S3_passive marked done {}
+12-09 21:57:10 [  1.29h] INFO  | anchor c10: tau_mem 10.4844 (v27 10.4844); thresholds that differ from v27: SD 0.9 vs 0.88
+12-09 21:57:11 [  1.29h] INFO  | v28 phase s3 finished {}
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 TREMOR                         1-rho coarse 0.0200 fine 0.0270 strict 0.0130 | Vid/Fine FPR coarse 0.44/1.11 fine 0.90/2.16
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 no label condition             1-rho coarse 0.0000 fine 0.0000 strict 0.0000 | Vid/Fine FPR coarse 1.58/1.40 fine 1.58/1.40
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 logits instead of phi          1-rho coarse 0.0200 fine 0.0210 strict 0.0110 | Vid/Fine FPR coarse 0.75/2.06 fine 0.92/2.29
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 early layer instead of phi     1-rho coarse 0.0046 fine 0.0046 strict 0.0021 | Vid/Fine FPR coarse 1.46/1.24 fine 1.46/1.24
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 pixels instead of phi          1-rho coarse 0.0200 fine 0.0210 strict 0.0056 | Vid/Fine FPR coarse 1.58/1.89 fine 1.69/1.95
+12-09 21:57:41 [  1.30h] INFO  | fine grid c10 public encoder instead of phi  1-rho coarse 0.0038 fine 0.0038 strict 0.0010 | Vid/Fine FPR coarse 1.67/1.65 fine 1.67/1.65
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 k=1                            1-rho coarse 0.0056 fine 0.0056 strict 0.0007 | Vid/Fine FPR coarse 1.38/1.84 fine 1.38/1.84
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 k=3                            1-rho coarse 0.0100 fine 0.0170 strict 0.0082 | Vid/Fine FPR coarse 0.33/0.60 fine 1.17/1.79
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 k=12                           1-rho coarse 0.0500 fine 0.0560 strict 0.0360 | Vid/Fine FPR coarse 0.71/2.56 fine 1.15/3.54
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 store every query              1-rho coarse 0.0200 fine 0.0270 strict 0.0130 | Vid/Fine FPR coarse 0.44/1.11 fine 0.90/2.16
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 sketch d=16                    1-rho coarse 0.0200 fine 0.0250 strict 0.0140 | Vid/Fine FPR coarse 0.52/0.86 fine 0.83/1.40
+12-09 21:57:42 [  1.30h] INFO  | fine grid c10 sketch d=256                   1-rho coarse 0.0300 fine 0.0300 strict 0.0140 | Vid/Fine FPR coarse 1.10/2.40 fine 1.10/2.40
+12-09 21:57:42 [  1.30h] INFO  | ========== v28 phase s3 returned after 59.6 min
+12-09 21:57:42 [  1.30h] INFO  | ========== v28 phase coupling starts; 27.11 h left
+12-09 21:57:49 [  1.30h] INFO  | benign online c10 [v27 grid] rejected % (alarm only -> with quarantine): NAT 0.00->0.00  REUP 0.00->0.00  VID 0.44->0.85  FINE 1.11->1.89  EXPL 0.06->0.25  OPT 0.23->0.33
+12-09 21:57:49 [  1.30h] INFO  | benign online c10 [fine grid] rejected % (alarm only -> with quarantine): NAT 0.00->0.00  REUP 0.00->0.00  VID 0.90->2.25  FINE 2.16->4.71  EXPL 0.32->1.03  OPT 0.51->0.65
+12-09 21:57:58 [  1.30h] INFO  | border replacement alone, c10: label changes in 17.9% of the draws; 48/60 sources have at least one border that changes the label
+12-09 21:58:05 [  1.31h] INFO  | channels c10: rho 0.98, P(change | similar) for attack queries 0.998, price 0.003 bits
+12-09 21:58:25 [  1.31h] INFO  | kappa c10: boundary point 0 done
+12-09 21:58:33 [  1.31h] INFO  | kappa c10: boundary point 1 done
+12-09 21:58:41 [  1.32h] INFO  | kappa c10: boundary point 2 done
+12-09 21:58:50 [  1.32h] INFO  | kappa c10: boundary point 3 done
+12-09 21:58:58 [  1.32h] INFO  | kappa c10: boundary point 4 done
+12-09 21:59:06 [  1.32h] INFO  | kappa c10: boundary point 5 done
+12-09 21:59:14 [  1.33h] INFO  | kappa c10: boundary point 6 done
+12-09 21:59:22 [  1.33h] INFO  | kappa c10: boundary point 7 done
+12-09 21:59:31 [  1.33h] INFO  | kappa c10: boundary point 8 done
+12-09 21:59:39 [  1.33h] INFO  | kappa c10: boundary point 9 done
+12-09 21:59:47 [  1.33h] INFO  | kappa c10: boundary point 10 done
+12-09 21:59:55 [  1.34h] INFO  | kappa c10: boundary point 11 done
+12-09 22:00:03 [  1.34h] INFO  | kappa c10: boundary point 12 done
+12-09 22:00:10 [  1.34h] INFO  | kappa c10: boundary point 13 done
+12-09 22:00:16 [  1.34h] INFO  | kappa c10: boundary point 14 done
+12-09 22:00:22 [  1.34h] INFO  | kappa c10: boundary point 15 done
+12-09 22:00:28 [  1.35h] INFO  | kappa c10: boundary point 16 done
+12-09 22:00:32 [  1.35h] INFO  | kappa c10: boundary point 17 done
+12-09 22:00:37 [  1.35h] INFO  | kappa c10: boundary point 18 done
+12-09 22:00:45 [  1.35h] INFO  | kappa c10: boundary point 19 done
+12-09 22:00:52 [  1.35h] INFO  | kappa c10: boundary point 20 done
+12-09 22:01:00 [  1.35h] INFO  | kappa c10: boundary point 21 done
+12-09 22:01:09 [  1.36h] INFO  | kappa c10: boundary point 22 done
+12-09 22:01:17 [  1.36h] INFO  | kappa c10: boundary point 23 done
+12-09 22:01:25 [  1.36h] INFO  | frontier c10: boundary point 0 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:25 [  1.36h] INFO  | frontier c10: boundary point 1 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:25 [  1.36h] INFO  | frontier c10: boundary point 2 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:26 [  1.36h] INFO  | frontier c10: boundary point 3 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:26 [  1.36h] INFO  | frontier c10: boundary point 4 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:26 [  1.36h] INFO  | frontier c10: boundary point 5 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:27 [  1.36h] INFO  | frontier c10: boundary point 6 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:27 [  1.36h] INFO  | frontier c10: boundary point 7 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:27 [  1.36h] INFO  | frontier c10: boundary point 8 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:27 [  1.36h] INFO  | frontier c10: boundary point 9 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:28 [  1.36h] INFO  | frontier c10: boundary point 10 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:28 [  1.36h] INFO  | frontier c10: boundary point 11 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:28 [  1.36h] INFO  | frontier c10: boundary point 12 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:29 [  1.36h] INFO  | frontier c10: boundary point 13 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:29 [  1.36h] INFO  | frontier c10: boundary point 14 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:01:29 [  1.36h] INFO  | frontier c10: boundary point 15 done; at delta=0.1 the TREMOR batch alarm is 1.00
+12-09 22:02:09 [  1.37h] INFO  | D.5 c10: A=13.6 kappa2=0.347 tau=0.229 | TREMOR (v27 grid): 1-rho=0.02 sigma=1.14 bits=0.0116 | victim similarity: 1-rho=6.02e-06 sigma=0.0197 bits=0.8194 | TREMOR (fine grid): 1-rho=0.027 sigma=1.32 bits=0.0087
+12-09 22:02:09 [  1.37h] INFO  | v28 phase coupling finished {}
+12-09 22:02:09 [  1.37h] INFO  | ========== v28 phase coupling returned after 4.4 min
+12-09 22:02:09 [  1.37h] INFO  | ========== v28 phase scale starts; 27.03 h left
+12-09 22:02:40 [  1.38h] INFO  | scale c10 [v27 grid] store       0 (0 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.44 FINE=1.11 EXPL=0.06 OPT=0.23
+12-09 22:02:40 [  1.38h] INFO  | scale c10 [v27 grid] store   2,000 (983 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.44 FINE=1.11 EXPL=0.06 OPT=0.23
+12-09 22:02:40 [  1.38h] INFO  | scale c10 [v27 grid] store  10,000 (4,922 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.44 FINE=1.11 EXPL=0.06 OPT=0.23
+12-09 22:02:40 [  1.38h] INFO  | scale c10 [v27 grid] store  40,000 (19,650 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.44 FINE=1.14 EXPL=0.07 OPT=0.23
+12-09 22:02:41 [  1.38h] INFO  | scale c10 [v27 grid] store  42,200 (20,760 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.44 FINE=1.14 EXPL=0.07 OPT=0.23
+12-09 22:02:41 [  1.38h] INFO  | scale c10 [v27 grid] store 100,000 (67,722 stored after the margin filter)  FPR% NAT=0.02 REUP=0.08 VID=0.65 FINE=1.51 EXPL=0.11 OPT=0.56
+12-09 22:02:42 [  1.38h] INFO  | scale c10 [v27 grid] store 200,000 (149,072 stored after the margin filter)  FPR% NAT=0.10 REUP=0.19 VID=1.10 FINE=2.40 EXPL=0.17 OPT=1.26
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [v27 grid] store 200,544 (149,513 stored after the margin filter)  FPR% NAT=0.10 REUP=0.19 VID=1.10 FINE=2.40 EXPL=0.17 OPT=1.26
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [fine grid] store       0 (0 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [fine grid] store   2,000 (983 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [fine grid] store  10,000 (4,922 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [fine grid] store  40,000 (19,650 stored after the margin filter)  FPR% NAT=0.00 REUP=0.03 VID=0.90 FINE=2.22 EXPL=0.35 OPT=0.56
+12-09 22:02:43 [  1.38h] INFO  | scale c10 [fine grid] store  42,200 (20,760 stored after the margin filter)  FPR% NAT=0.00 REUP=0.03 VID=0.90 FINE=2.24 EXPL=0.35 OPT=0.56
+12-09 22:02:44 [  1.38h] INFO  | scale c10 [fine grid] store 100,000 (67,722 stored after the margin filter)  FPR% NAT=0.22 REUP=0.47 VID=2.25 FINE=3.97 EXPL=0.57 OPT=2.24
+12-09 22:02:44 [  1.38h] INFO  | scale c10 [fine grid] store 200,000 (149,072 stored after the margin filter)  FPR% NAT=0.56 REUP=1.15 VID=3.54 FINE=5.92 EXPL=0.95 OPT=3.87
+12-09 22:02:45 [  1.38h] INFO  | scale c10 [fine grid] store 200,544 (149,513 stored after the margin filter)  FPR% NAT=0.56 REUP=1.15 VID=3.56 FINE=5.92 EXPL=0.95 OPT=3.87
+12-09 22:02:45 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store       0 (0 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:45 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store   2,000 (983 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:45 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store  10,000 (4,922 stored after the margin filter)  FPR% NAT=0.00 REUP=0.00 VID=0.90 FINE=2.16 EXPL=0.32 OPT=0.51
+12-09 22:02:46 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store  40,000 (19,650 stored after the margin filter)  FPR% NAT=0.00 REUP=0.03 VID=0.90 FINE=2.22 EXPL=0.35 OPT=0.56
+12-09 22:02:46 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store  42,200 (20,760 stored after the margin filter)  FPR% NAT=0.00 REUP=0.03 VID=0.90 FINE=2.24 EXPL=0.35 OPT=0.56
+12-09 22:02:46 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store 100,000 (67,722 stored after the margin filter)  FPR% NAT=0.22 REUP=0.47 VID=2.25 FINE=3.97 EXPL=0.57 OPT=2.24
+12-09 22:02:47 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store 200,000 (149,072 stored after the margin filter)  FPR% NAT=0.56 REUP=1.15 VID=3.54 FINE=5.92 EXPL=0.95 OPT=3.87
+12-09 22:02:48 [  1.38h] INFO  | scale c10 [0.973 (12-08 run)] store 200,544 (149,513 stored after the margin filter)  FPR% NAT=0.56 REUP=1.15 VID=3.56 FINE=5.92 EXPL=0.95 OPT=3.87
+12-09 22:02:48 [  1.38h] INFO  | v28 phase scale finished {}
+12-09 22:02:48 [  1.38h] INFO  | ========== v28 phase scale returned after 0.6 min
+12-09 22:02:48 [  1.38h] INFO  | ========== v28 phase report starts; 27.02 h left
+12-09 22:02:49 [  1.38h] INFO  | report written: /workspace/tremor/tremor_runs_v28_c10/v28_report.md ; bundle /workspace/tremor/tremor_runs_v28_c10/tremor_results_v28_c10.zip (0.1 MiB)
+12-09 22:02:49 [  1.38h] INFO  | ========== v28 phase report returned after 0.0 min
+12-09 22:02:50 [  0.00h] INFO  | ====================================================================================================
+12-09 22:02:50 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #9
+12-09 22:02:50 [  0.00h] INFO  | budget 27.019 h for THIS session (started Wed Dec  9 22:02:50 2026); time left 27.02 h
+12-09 22:02:50 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:02:54 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 23.1 / 23.5 GiB  torch 2.8.0+cu129
+12-09 22:02:54 [  0.00h] INFO  | ====================================================================================================
+12-09 22:02:54 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #10
+12-09 22:02:54 [  0.00h] INFO  | budget 27.018 h for THIS session (started Wed Dec  9 22:02:54 2026); time left 27.02 h
+12-09 22:02:54 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:02:58 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 22.6 / 23.5 GiB  torch 2.8.0+cu129
+12-09 22:02:58 [  0.00h] INFO  | ====================================================================================================
+12-09 22:02:58 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #11
+12-09 22:02:58 [  0.00h] INFO  | budget 27.017 h for THIS session (started Wed Dec  9 22:02:58 2026); time left 27.02 h
+12-09 22:02:58 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:03:02 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 22.0 / 23.5 GiB  torch 2.8.0+cu129
+12-09 22:03:02 [  0.00h] INFO  | ====================================================================================================
+12-09 22:03:02 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #12
+12-09 22:03:02 [  0.00h] INFO  | budget 27.016 h for THIS session (started Wed Dec  9 22:03:02 2026); time left 27.02 h
+12-09 22:03:02 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:03:06 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 20.6 / 23.5 GiB  torch 2.8.0+cu129
+12-09 22:03:06 [  0.00h] INFO  | ====================================================================================================
+12-09 22:03:06 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #13
+12-09 22:03:06 [  0.00h] INFO  | budget 27.015 h for THIS session (started Wed Dec  9 22:03:06 2026); time left 27.01 h
+12-09 22:03:06 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:03:10 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 20.0 / 23.5 GiB  torch 2.8.0+cu129
+12-09 22:03:10 [  0.00h] INFO  | ====================================================================================================
+12-09 22:03:10 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #14
+12-09 22:03:10 [  0.00h] INFO  | budget 27.014 h for THIS session (started Wed Dec  9 22:03:10 2026); time left 27.01 h
+12-09 22:03:10 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.6 h, S2_traces by 7.0 h, S3_passive by 7.8 h, S3c_consistency by 7.9 h, S3v_visuals by 8.2 h, S4_active by 20.3 h, S4b_surrogate by 20.9 h, S5_coupling by 21.7 h, S6_ablation by 23.8 h, S4x_extend by 25.7 h, S7_cost by 26.0 h, S8_report by 27.0 h
+12-09 22:03:14 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 18.6 / 23.5 GiB  torch 2.8.0+cu129
+12-10 00:00:12 [  0.00h] INFO  | ====================================================================================================
+12-10 00:00:12 [  0.00h] INFO  | TREMOR run 'tremor_v27'  OUT=/workspace/tremor/tremor_runs_v28_c10  DATA=/workspace/tremor/tremor_data_v1  SMOKE=False  restart #15
+12-10 00:00:12 [  0.00h] INFO  | budget 25.064 h for THIS session (started Thu Dec 10 00:00:12 2026); time left 25.06 h
+12-10 00:00:12 [  0.00h] INFO  | stage plan for a fresh run: S0_prep by 0.8 h, S1_benign by 1.5 h, S2_traces by 6.5 h, S3_passive by 7.3 h, S3c_consistency by 7.3 h, S3v_visuals by 7.6 h, S4_active by 18.8 h, S4b_surrogate by 19.3 h, S5_coupling by 20.1 h, S6_ablation by 22.1 h, S4x_extend by 23.9 h, S7_cost by 24.1 h, S8_report by 25.1 h
+12-10 00:00:16 [  0.00h] INFO  | GPU NVIDIA GeForce RTX 4090  capability (8, 9)  free 23.1 / 23.5 GiB  torch 2.8.0+cu129
+12-10 00:00:16 [  0.00h] INFO  | ========== v28 phase active starts; 25.06 h left
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t0: 600 jobs for this process, 600 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t0: 0 jobs for this process, 0 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t1: 660 jobs for this process, 660 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t1: 0 jobs for this process, 0 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t2: 300 jobs for this process, 300 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t2: 0 jobs for this process, 0 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t3: 600 jobs for this process, 600 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t3: 0 jobs for this process, 0 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t4: 60 jobs for this process, 60 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t4: 950 jobs for this process, 950 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_active_t5: 480 jobs for this process, 480 done or given up, tiers 
+12-10 00:00:16 [  0.00h] INFO  | v28_ablation_t5: 0 jobs for this process, 0 done or given up, tiers 
+12-10 00:00:17 [  0.00h] INFO  | v28 phase active finished {'runs': 3650}
+12-10 00:00:17 [  0.00h] INFO  | ========== v28 phase active returned after 0.0 min
+12-10 00:00:17 [  0.00h] INFO  | ========== v28 phase report starts; 25.06 h left
