@@ -1,7 +1,7 @@
 """TREMOR paper design system. Single source of truth for every figure.
 
 Import this in any plotting code:
-    import sys; sys.path.insert(0, "/home/claude/viz/design")
+    import sys; sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
     from tremor_style import *
     apply_style()
 
@@ -175,7 +175,7 @@ def note(ax, x, y, text, **kw):
     return ax.text(x, y, text, **kw)
 
 
-def save_fig(fig, name, outdir="/home/claude/viz/out"):
+def save_fig(fig, name, outdir="out"):
     """Save vector PDF (for LaTeX) and a 300 dpi PNG (for review). Returns the paths."""
     os.makedirs(outdir, exist_ok=True)
     pdf = os.path.join(outdir, f"{name}.pdf")

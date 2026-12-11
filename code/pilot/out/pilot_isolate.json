@@ -1,0 +1,134 @@
+{
+ "win": 32,
+ "thr": 6,
+ "fpr": {
+  "B1_test": 0.0,
+  "B2_test": 0.0,
+  "B3_test": 0.0020833333333333333,
+  "B4_test": 0.019727891156462583,
+  "B5_test": 0.5068676716917923,
+  "B6_test": 0.023255813953488372
+ },
+ "users": {
+  "B1_test": 0.0,
+  "B2_test": 0.0,
+  "B3_test": 0.016666666666666666,
+  "B4_test": 0.04285714285714286,
+  "B5_test": 1.0,
+  "B6_test": 0.13333333333333333
+ },
+ "det": {
+  "boundary_plain": {
+   "dr": 0.9333333333333333,
+   "q_med": 21.0
+  },
+  "hsja_coarse0.03": {
+   "dr": 1.0,
+   "q_med": 19.0
+  },
+  "hsja_coarse0.1": {
+   "dr": 1.0,
+   "q_med": 18.0
+  },
+  "hsja_coarse0.3": {
+   "dr": 1.0,
+   "q_med": 14.0
+  },
+  "hsja_coarse0.5": {
+   "dr": 1.0,
+   "q_med": 16.0
+  },
+  "hsja_coarse1.5": {
+   "dr": 0.9333333333333333,
+   "q_med": 17.5
+  },
+  "hsja_coarse3.0": {
+   "dr": 1.0,
+   "q_med": 18.0
+  },
+  "hsja_encblind0.1": {
+   "dr": 1.0,
+   "q_med": 17.0
+  },
+  "hsja_encblind": {
+   "dr": 1.0,
+   "q_med": 20.5
+  },
+  "hsja_plain": {
+   "dr": 0.9666666666666667,
+   "q_med": 19.0
+  },
+  "hsja_rerender": {
+   "dr": 1.0,
+   "q_med": 18.0
+  },
+  "hsja_surblind0.1": {
+   "dr": 1.0,
+   "q_med": 20.5
+  },
+  "hsja_surblind": {
+   "dr": 1.0,
+   "q_med": 24.5
+  }
+ },
+ "interleave": {
+  "plain": [
+   [
+    23,
+    8000
+   ],
+   [
+    10,
+    8000
+   ],
+   [
+    12,
+    8000
+   ],
+   [
+    23,
+    8000
+   ],
+   [
+    23,
+    8000
+   ],
+   [
+    11,
+    8000
+   ]
+  ],
+  "cover": [
+   [
+    30,
+    16000
+   ],
+   [
+    25,
+    16000
+   ],
+   [
+    23,
+    16000
+   ],
+   [
+    15,
+    16000
+   ],
+   [
+    15,
+    16000
+   ],
+   [
+    47,
+    16000
+   ]
+  ]
+ },
+ "interleave_dr": {
+  "plain": 1.0,
+  "cover": 1.0
+ },
+ "sybil_dr": 0.0,
+ "note": "Sybil accounts send one query each, so a per-account label window never holds two labels"
+}

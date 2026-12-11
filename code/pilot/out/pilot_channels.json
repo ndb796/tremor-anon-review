@@ -1,0 +1,183 @@
+{
+ "target": 0.9,
+ "rho": 0.9597030150753769,
+ "tests": {
+  "pix": {
+   "thr": 50.0,
+   "tpr": 0.9301333333333334,
+   "fpr": {
+    "Nat": 0.0,
+    "Reup": 0.00725689404934688,
+    "Vid": 0.09791666666666667,
+    "Fine": 0.07142857142857142,
+    "Expl": 0.0033500837520938024
+   },
+   "n": {
+    "Nat": 2500,
+    "Reup": 689,
+    "Vid": 960,
+    "Fine": 1470,
+    "Expl": 2985
+   },
+   "bits": {
+    "Nat": 12.18322182405577,
+    "Reup": 7.00194152232325,
+    "Vid": 3.2478111884372023,
+    "Fine": 3.702864366563925,
+    "Expl": 8.117096565771126
+   },
+   "bits_lb": {
+    "Nat": true,
+    "Reup": false,
+    "Vid": false,
+    "Fine": false,
+    "Expl": false
+   },
+   "evasive": {
+    "noise 0.1": 6.666666666666667e-05,
+    "noise 0.3": 0.0,
+    "noise 0.5": 0.0,
+    "re-rendering": 0.0,
+    "encoder blinding": 0.11725,
+    "surrogate blinding": 0.00525
+   }
+  },
+  "vsim": {
+   "thr": 0.9999987483024597,
+   "tpr": 0.9003777777777778,
+   "fpr": {
+    "Nat": 0.0,
+    "Reup": 0.00725689404934688,
+    "Vid": 0.010416666666666666,
+    "Fine": 0.01292517006802721,
+    "Expl": 0.0006700167504187605
+   },
+   "n": {
+    "Nat": 2500,
+    "Reup": 689,
+    "Vid": 960,
+    "Fine": 1470,
+    "Expl": 2985
+   },
+   "bits": {
+    "Nat": 12.136314734739996,
+    "Reup": 6.955034433007476,
+    "Vid": 6.433564855911703,
+    "Fine": 6.122275281470688,
+    "Expl": 10.392117571342714
+   },
+   "bits_lb": {
+    "Nat": true,
+    "Reup": false,
+    "Vid": false,
+    "Fine": false,
+    "Expl": false
+   },
+   "evasive": {
+    "noise 0.1": 0.0,
+    "noise 0.3": 0.0,
+    "noise 0.5": 0.0,
+    "re-rendering": 0.0,
+    "encoder blinding": 0.00375,
+    "surrogate blinding": 0.001875
+   }
+  },
+  "margin": {
+   "thr": 0.04033255577087398,
+   "tpr": 0.9,
+   "fpr": {
+    "Nat": 0.0056,
+    "Reup": 0.00725689404934688,
+    "Vid": 0.009375,
+    "Fine": 0.012244897959183673,
+    "Expl": 0.006365159128978224
+   },
+   "n": {
+    "Nat": 2500,
+    "Reup": 689,
+    "Vid": 960,
+    "Fine": 1470,
+    "Expl": 2985
+   },
+   "bits": {
+    "Nat": 7.328354364046795,
+    "Reup": 6.954428984371879,
+    "Vid": 6.584962500721156,
+    "Fine": 6.199672344836364,
+    "Expl": 7.143584609263532
+   },
+   "bits_lb": {
+    "Nat": false,
+    "Reup": false,
+    "Vid": false,
+    "Fine": false,
+    "Expl": false
+   },
+   "evasive": {
+    "noise 0.1": 0.12086666666666666,
+    "noise 0.3": 0.04566666666666667,
+    "noise 0.5": 0.029133333333333334,
+    "re-rendering": 0.0164,
+    "encoder blinding": 0.04825,
+    "surrogate blinding": 0.048125
+   }
+  },
+  "change": {
+   "thr": 0.999940687417984,
+   "tpr": 0.9,
+   "fpr": {
+    "Nat": 0.0,
+    "Reup": 0.0,
+    "Vid": 0.0,
+    "Fine": 0.0,
+    "Expl": 0.0
+   },
+   "n": {
+    "Nat": 2500,
+    "Reup": 689,
+    "Vid": 960,
+    "Fine": 1470,
+    "Expl": 2985
+   },
+   "bits": {
+    "Nat": 12.1357092861044,
+    "Reup": 10.276357079259242,
+    "Vid": 10.754887502163468,
+    "Fine": 11.369597346278677,
+    "Expl": 12.391512122707118
+   },
+   "bits_lb": {
+    "Nat": true,
+    "Reup": true,
+    "Vid": true,
+    "Fine": true,
+    "Expl": true
+   },
+   "evasive": {
+    "noise 0.1": 0.06773333333333334,
+    "noise 0.3": 0.0012666666666666666,
+    "noise 0.5": 0.0,
+    "re-rendering": 0.0,
+    "encoder blinding": 0.05575,
+    "surrogate blinding": 0.047
+   }
+  }
+ },
+ "at_rho": {
+  "attack_S": 0.9922888888888889,
+  "attack_W": 0.987,
+  "attack_W_given_S": 0.9946700109735068,
+  "price_bits": 0.007710114450945378,
+  "benign_S_Nat": 0.4084,
+  "benign_W_Nat": 0.0048,
+  "benign_S_Reup": 0.33962264150943394,
+  "benign_W_Reup": 0.00725689404934688,
+  "benign_S_Vid": 0.903125,
+  "benign_W_Vid": 0.128125,
+  "benign_S_Fine": 0.7224489795918367,
+  "benign_W_Fine": 0.15510204081632653,
+  "benign_S_Expl": 0.38257956448911223,
+  "benign_W_Expl": 0.039530988274706864
+ },
+ "note": "bits use half a count when a benign category has no alarm (lower bound)"
+}

@@ -1,0 +1,5876 @@
+{
+ "generated": "2026-12-10 17:34:00",
+ "adaptive": [
+  {
+   "ds": "c10",
+   "victim": "mobilenetv2_x1_0",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": false,
+   "source": "S4",
+   "k": 0,
+   "n": 12,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 24.25007574992425
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 32,
+   "n": 60,
+   "rate": 53.333333333333336,
+   "lo": 40.89320867113511,
+   "hi": 65.372298459012
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 24,
+   "n": 60,
+   "rate": 40.0,
+   "lo": 28.569303003765505,
+   "hi": 52.63417560579315
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 53,
+   "n": 60,
+   "rate": 88.33333333333333,
+   "lo": 77.82097940014185,
+   "hi": 94.23235259654994
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 46,
+   "n": 60,
+   "rate": 76.66666666666667,
+   "lo": 64.563488659608,
+   "hi": 85.56056838156893
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "AdvQDet-style",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 36,
+   "n": 60,
+   "rate": 60.0,
+   "lo": 47.36582439420685,
+   "hi": 71.43069699623449
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 17,
+   "n": 60,
+   "rate": 28.333333333333332,
+   "lo": 18.50667860430859,
+   "hi": 40.76752504973517
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 46,
+   "n": 60,
+   "rate": 76.66666666666667,
+   "lo": 64.563488659608,
+   "hi": 85.56056838156893
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 27,
+   "n": 60,
+   "rate": 45.0,
+   "lo": 33.09345385376083,
+   "hi": 57.5082854510185
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 36,
+   "n": 60,
+   "rate": 60.0,
+   "lo": 47.36582439420685,
+   "hi": 71.43069699623449
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 25,
+   "n": 60,
+   "rate": 41.666666666666664,
+   "lo": 30.064086487871833,
+   "hi": 54.27214568676039
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "GWAD-style",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 56,
+   "n": 60,
+   "rate": 93.33333333333333,
+   "lo": 84.07442010623228,
+   "hi": 97.3771725856802
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 35,
+   "n": 60,
+   "rate": 58.333333333333336,
+   "lo": 45.72785431323962,
+   "hi": 69.93591351212818
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Label-only",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 58,
+   "n": 60,
+   "rate": 96.66666666666667,
+   "lo": 88.63601247107462,
+   "hi": 99.08108735098499
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 36,
+   "n": 60,
+   "rate": 60.0,
+   "lo": 47.36582439420685,
+   "hi": 71.43069699623449
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 54,
+   "n": 60,
+   "rate": 90.0,
+   "lo": 79.85030550748895,
+   "hi": 95.33578005427641
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 7,
+   "n": 60,
+   "rate": 11.666666666666666,
+   "lo": 5.767647403450049,
+   "hi": 22.17902059985814
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 20,
+   "n": 60,
+   "rate": 33.333333333333336,
+   "lo": 22.72909421592783,
+   "hi": 45.9433701333366
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 51,
+   "n": 60,
+   "rate": 85.0,
+   "lo": 73.88517410884039,
+   "hi": 91.90265075770431
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 33,
+   "n": 60,
+   "rate": 55.0,
+   "lo": 42.4917145489815,
+   "hi": 66.9065461462392
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Lee et al.",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 56,
+   "n": 60,
+   "rate": 93.33333333333333,
+   "lo": 84.07442010623228,
+   "hi": 97.3771725856802
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 35,
+   "n": 60,
+   "rate": 58.333333333333336,
+   "lo": 45.72785431323962,
+   "hi": 69.93591351212818
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 60,
+   "rate": 6.666666666666667,
+   "lo": 2.6228274143197927,
+   "hi": 15.925579893767722
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 16,
+   "n": 60,
+   "rate": 26.666666666666668,
+   "lo": 17.132496487078853,
+   "hi": 39.00895360189134
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 51,
+   "n": 60,
+   "rate": 85.0,
+   "lo": 73.88517410884039,
+   "hi": 91.90265075770431
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 53,
+   "n": 60,
+   "rate": 88.33333333333333,
+   "lo": 77.82097940014185,
+   "hi": 94.23235259654994
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Margin test",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 35,
+   "n": 60,
+   "rate": 58.333333333333336,
+   "lo": 45.72785431323962,
+   "hi": 69.93591351212818
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S2 traces",
+   "k": 32,
+   "n": 33,
+   "rate": 96.96969696969697,
+   "lo": 84.68093832683194,
+   "hi": 99.46307279103483
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S2 traces",
+   "k": 32,
+   "n": 33,
+   "rate": 96.96969696969697,
+   "lo": 84.68093832683194,
+   "hi": 99.46307279103483
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S2 traces",
+   "k": 18,
+   "n": 33,
+   "rate": 54.54545454545455,
+   "lo": 37.985657943749565,
+   "hi": 70.1573108741085
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S2 traces",
+   "k": 1,
+   "n": 33,
+   "rate": 3.0303030303030303,
+   "lo": 0.5369272089651719,
+   "hi": 15.319061673168068
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S2 traces",
+   "k": 32,
+   "n": 33,
+   "rate": 96.96969696969697,
+   "lo": 84.68093832683194,
+   "hi": 99.46307279103483
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S2 traces",
+   "k": 30,
+   "n": 33,
+   "rate": 90.9090909090909,
+   "lo": 76.42705646564896,
+   "hi": 96.8596628950737
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S2 traces",
+   "k": 3,
+   "n": 33,
+   "rate": 9.090909090909092,
+   "lo": 3.140337104926306,
+   "hi": 23.572943534351033
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S2 traces",
+   "k": 32,
+   "n": 33,
+   "rate": 96.96969696969697,
+   "lo": 84.68093832683194,
+   "hi": 99.46307279103483
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 33,
+   "n": 60,
+   "rate": 55.0,
+   "lo": 42.4917145489815,
+   "hi": 66.9065461462392
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "PIHA",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 13,
+   "n": 60,
+   "rate": 21.666666666666668,
+   "lo": 13.122921046407013,
+   "hi": 33.62026834734252
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 5,
+   "n": 60,
+   "rate": 8.333333333333334,
+   "lo": 3.6119924050485896,
+   "hi": 18.06916846811248
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "SD",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 58,
+   "n": 60,
+   "rate": 96.66666666666667,
+   "lo": 88.63601247107462,
+   "hi": 99.08108735098499
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 35,
+   "n": 60,
+   "rate": 58.333333333333336,
+   "lo": 45.72785431323962,
+   "hi": 69.93591351212818
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet56",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": false,
+   "source": "S4",
+   "k": 0,
+   "n": 12,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 24.25007574992425
+  },
+  {
+   "ds": "c10",
+   "victim": "vgg13_bn",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": false,
+   "source": "S4",
+   "k": 0,
+   "n": 12,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 24.25007574992425
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 17,
+   "n": 19,
+   "rate": 89.47368421052632,
+   "lo": 68.6054495051583,
+   "hi": 97.06420586049033
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 19,
+   "rate": 5.2631578947368425,
+   "lo": 0.935175249052995,
+   "hi": 24.639215336545213
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "AdvQDet-style",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 16,
+   "n": 18,
+   "rate": 88.88888888888889,
+   "lo": 67.19975513339578,
+   "hi": 96.89811315464172
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 16,
+   "n": 19,
+   "rate": 84.21052631578948,
+   "lo": 62.434072356823314,
+   "hi": 94.47962896007218
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 19,
+   "rate": 5.2631578947368425,
+   "lo": 0.935175249052995,
+   "hi": 24.639215336545213
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Blacklight",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 18,
+   "rate": 16.666666666666668,
+   "lo": 5.836470400465756,
+   "hi": 39.22249963835924
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 19,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.818436536845052
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 3,
+   "n": 18,
+   "rate": 16.666666666666668,
+   "lo": 5.836470400465756,
+   "hi": 39.22249963835924
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 19,
+   "rate": 5.2631578947368425,
+   "lo": 0.935175249052995,
+   "hi": 24.639215336545213
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "GWAD-style",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 15,
+   "n": 18,
+   "rate": 83.33333333333333,
+   "lo": 60.77750036164077,
+   "hi": 94.16352959953424
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 19,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.818436536845052
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Label-only",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 14,
+   "n": 18,
+   "rate": 77.77777777777777,
+   "lo": 54.784973547694506,
+   "hi": 90.999218086618
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 15,
+   "n": 18,
+   "rate": 83.33333333333333,
+   "lo": 60.77750036164077,
+   "hi": 94.16352959953424
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 14,
+   "n": 18,
+   "rate": 77.77777777777777,
+   "lo": 54.784973547694506,
+   "hi": 90.999218086618
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 10,
+   "n": 19,
+   "rate": 52.63157894736842,
+   "lo": 31.707482511825113,
+   "hi": 72.67049451255146
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 19,
+   "rate": 5.2631578947368425,
+   "lo": 0.935175249052995,
+   "hi": 24.639215336545213
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Lee et al.",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 15,
+   "n": 18,
+   "rate": 83.33333333333333,
+   "lo": 60.77750036164077,
+   "hi": 94.16352959953424
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 17,
+   "n": 18,
+   "rate": 94.44444444444444,
+   "lo": 74.24220019799247,
+   "hi": 99.01250641690757
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 16,
+   "n": 19,
+   "rate": 84.21052631578948,
+   "lo": 62.434072356823314,
+   "hi": 94.47962896007218
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 4,
+   "n": 18,
+   "rate": 22.22222222222222,
+   "lo": 9.000781913382,
+   "hi": 45.21502645230549
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "Margin test",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 40,
+   "n": 40,
+   "rate": 100.0,
+   "lo": 91.23754607496078,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 40,
+   "rate": 5.0,
+   "lo": 1.3820377146101093,
+   "hi": 16.5041708179252
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S2 traces",
+   "k": 27,
+   "n": 33,
+   "rate": 81.81818181818181,
+   "lo": 65.61143295070478,
+   "hi": 91.38934877430174
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S2 traces",
+   "k": 27,
+   "n": 33,
+   "rate": 81.81818181818181,
+   "lo": 65.61143295070478,
+   "hi": 91.38934877430174
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S2 traces",
+   "k": 29,
+   "n": 32,
+   "rate": 90.625,
+   "lo": 75.78150066422117,
+   "hi": 96.75990373736805
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S2 traces",
+   "k": 0,
+   "n": 33,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 10.427343003561191
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S2 traces",
+   "k": 27,
+   "n": 33,
+   "rate": 81.81818181818181,
+   "lo": 65.61143295070478,
+   "hi": 91.38934877430174
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S2 traces",
+   "k": 10,
+   "n": 32,
+   "rate": 31.25,
+   "lo": 17.952352116618737,
+   "hi": 48.56699969803239
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S2 traces",
+   "k": 2,
+   "n": 33,
+   "rate": 6.0606060606060606,
+   "lo": 1.6780530429070948,
+   "hi": 19.606581717798193
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "None",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S2 traces",
+   "k": 27,
+   "n": 33,
+   "rate": 81.81818181818181,
+   "lo": 65.61143295070478,
+   "hi": 91.38934877430174
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 19,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.818436536845052
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 19,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.818436536845052
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "PIHA",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 18,
+   "n": 18,
+   "rate": 100.0,
+   "lo": 82.41154494176251,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 18,
+   "rate": 5.555555555555555,
+   "lo": 0.9874935830924522,
+   "hi": 25.75779980200754
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 19,
+   "rate": 5.2631578947368425,
+   "lo": 0.935175249052995,
+   "hi": 24.639215336545213
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 17.58845505823749
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 19,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.818436536845052
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "SD",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 15,
+   "n": 18,
+   "rate": 83.33333333333333,
+   "lo": 60.77750036164077,
+   "hi": 94.16352959953424
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "Border replacement",
+   "main": true,
+   "source": "S4",
+   "k": 40,
+   "n": 40,
+   "rate": 100.0,
+   "lo": 91.23754607496078,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "Continuous re-rendering",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "Cover traffic",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "Feature blinding",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 40,
+   "rate": 2.5,
+   "lo": 0.44267174077949184,
+   "hi": 12.881659488007779
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "OARS+subspace",
+   "main": true,
+   "source": "S4",
+   "k": 2,
+   "n": 40,
+   "rate": 5.0,
+   "lo": 1.3820377146101093,
+   "hi": 16.5041708179252
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "OARS-Boundary",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "OARS-RayS",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "OARS-SignOPT",
+   "main": true,
+   "source": "S4",
+   "k": 0,
+   "n": 40,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 8.762453925039232
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "defense": "TREMOR",
+   "adapt": "Sybil+interleave",
+   "main": true,
+   "source": "S4",
+   "k": 1,
+   "n": 40,
+   "rate": 2.5,
+   "lo": 0.44267174077949184,
+   "hi": 12.881659488007779
+  },
+  {
+   "ds": "in",
+   "victim": "vit_b_16",
+   "defense": "TREMOR",
+   "adapt": "OARS-HSJA",
+   "main": false,
+   "source": "S4",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 27.75401687666165
+  }
+ ],
+ "ablation": [
+  {
+   "ds": "c10",
+   "variant": "TREMOR",
+   "k": 1,
+   "n": 50,
+   "rate": 2.0,
+   "lo": 0.35391680889764615,
+   "hi": 10.495686471836953
+  },
+  {
+   "ds": "c10",
+   "variant": "no label condition",
+   "k": 37,
+   "n": 50,
+   "rate": 74.0,
+   "lo": 60.446578011000085,
+   "hi": 84.12862034863261
+  },
+  {
+   "ds": "c10",
+   "variant": "logits instead of phi",
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 7.135003417431873
+  },
+  {
+   "ds": "c10",
+   "variant": "early layer instead of phi",
+   "k": 4,
+   "n": 50,
+   "rate": 8.0,
+   "lo": 3.1549003255790686,
+   "hi": 18.838502545063708
+  },
+  {
+   "ds": "c10",
+   "variant": "pixels instead of phi",
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 7.135003417431873
+  },
+  {
+   "ds": "c10",
+   "variant": "public encoder instead of phi",
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 7.135003417431873
+  },
+  {
+   "ds": "c10",
+   "variant": "k=1",
+   "k": 5,
+   "n": 50,
+   "rate": 10.0,
+   "lo": 4.34751239915711,
+   "hi": 21.36049033478839
+  },
+  {
+   "ds": "c10",
+   "variant": "k=3",
+   "k": 3,
+   "n": 50,
+   "rate": 6.0,
+   "lo": 2.061459636463048,
+   "hi": 16.217343370877003
+  },
+  {
+   "ds": "c10",
+   "variant": "k=12",
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 7.135003417431873
+  },
+  {
+   "ds": "c10",
+   "variant": "store every query",
+   "k": 1,
+   "n": 50,
+   "rate": 2.0,
+   "lo": 0.35391680889764615,
+   "hi": 10.495686471836953
+  },
+  {
+   "ds": "c10",
+   "variant": "sketch d=16",
+   "k": 1,
+   "n": 50,
+   "rate": 2.0,
+   "lo": 0.35391680889764615,
+   "hi": 10.495686471836953
+  },
+  {
+   "ds": "c10",
+   "variant": "sketch d=256",
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 7.135003417431873
+  },
+  {
+   "ds": "c10",
+   "variant": "reject only",
+   "k": 1,
+   "n": 50,
+   "rate": 2.0,
+   "lo": 0.35391680889764615,
+   "hi": 10.495686471836953
+  },
+  {
+   "ds": "in",
+   "variant": "TREMOR",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "no label condition",
+   "k": 22,
+   "n": 30,
+   "rate": 73.33333333333333,
+   "lo": 55.551697955688304,
+   "hi": 85.81750444608937
+  },
+  {
+   "ds": "in",
+   "variant": "logits instead of phi",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "early layer instead of phi",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "pixels instead of phi",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "public encoder instead of phi",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "k=1",
+   "k": 1,
+   "n": 30,
+   "rate": 3.3333333333333335,
+   "lo": 0.5908437994857382,
+   "hi": 16.670751396958874
+  },
+  {
+   "ds": "in",
+   "variant": "k=3",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "k=12",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "store every query",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "sketch d=16",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "sketch d=256",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  },
+  {
+   "ds": "in",
+   "variant": "reject only",
+   "k": 0,
+   "n": 30,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 11.3517091390478
+  }
+ ],
+ "surrogate": [
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "mode": "iso",
+   "dist_med": 2.284054398536682,
+   "sigma_med": 0.1827703920919599,
+   "agree": 0.854888916015625,
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "Blacklight",
+   "mode": "surrogate",
+   "dist_med": 2.3166784048080444,
+   "sigma_med": 0.18559802279876791,
+   "agree": 0.854888916015625,
+   "k": 2,
+   "n": 60,
+   "rate": 3.3333333333333335,
+   "lo": 0.9189126490150246,
+   "hi": 11.363987528925378
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "mode": "iso",
+   "dist_med": 1.6827356219291687,
+   "sigma_med": 0.012000000000000023,
+   "agree": 0.854888916015625,
+   "k": 5,
+   "n": 60,
+   "rate": 8.333333333333334,
+   "lo": 3.6119924050485896,
+   "hi": 18.06916846811248
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "None",
+   "mode": "surrogate",
+   "dist_med": 1.554358959197998,
+   "sigma_med": 0.012000000000000023,
+   "agree": 0.854888916015625,
+   "k": 3,
+   "n": 60,
+   "rate": 5.0,
+   "lo": 1.714919117914121,
+   "hi": 13.700734625099836
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "mode": "iso",
+   "dist_med": 2.3698397874832153,
+   "sigma_med": 1.3003471811686043,
+   "agree": 0.854888916015625,
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.0173930477932895
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "defense": "TREMOR",
+   "mode": "surrogate",
+   "dist_med": 2.3172690868377686,
+   "sigma_med": 0.6752282495260284,
+   "agree": 0.854888916015625,
+   "k": 1,
+   "n": 60,
+   "rate": 1.6666666666666667,
+   "lo": 0.2948083860873681,
+   "hi": 8.855338226779478
+  }
+ ],
+ "floor": [
+  {
+   "width": 0.001,
+   "median": 0.5211951583623886,
+   "q1": 0.34299366921186447,
+   "q3": 1.2605158686637878,
+   "k": 10,
+   "n": 20,
+   "rate": 50.0,
+   "lo": 29.92949144298199,
+   "hi": 70.070508557018
+  },
+  {
+   "width": 0.003,
+   "median": 0.7569514513015747,
+   "q1": 0.5602185726165771,
+   "q3": 1.2169713973999023,
+   "k": 4,
+   "n": 20,
+   "rate": 20.0,
+   "lo": 8.065635327119997,
+   "hi": 41.602172202575986
+  },
+  {
+   "width": 0.01,
+   "median": 1.3048535585403442,
+   "q1": 0.8516168892383575,
+   "q3": 1.77657949924469,
+   "k": 3,
+   "n": 20,
+   "rate": 15.0,
+   "lo": 5.236779195949582,
+   "hi": 36.04232958869574
+  },
+  {
+   "width": 0.03,
+   "median": 1.6800448894500732,
+   "q1": 1.1605753004550934,
+   "q3": 2.3830097913742065,
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.11301254949332
+  },
+  {
+   "width": 0.1,
+   "median": 2.8240209817886353,
+   "q1": 1.9767496883869171,
+   "q3": 5.049445748329163,
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 16.11301254949332
+  }
+ ],
+ "passive": [
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "SD",
+   "thr": 0.88,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 81.11747851002865,
+    "OPT_te": 0.0
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 0.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 58.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "Blacklight",
+   "thr": 50.0,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.5748699698877635,
+    "VID_te": 9.520833333333334,
+    "FINE_te": 7.841269841269841,
+    "EXPL_te": 38.458452722063036,
+    "OPT_te": 5.687645687645688
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 2.1,
+    "VID_te": 72.0,
+    "FINE_te": 73.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 73.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 21.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "PIHA",
+   "thr": 0.0,
+   "fpr": {
+    "NAT_te": 0.02,
+    "REUP_te": 12.044894607172187,
+    "VID_te": 41.291666666666664,
+    "FINE_te": 35.333333333333336,
+    "EXPL_te": 0.7507163323782235,
+    "OPT_te": 77.2027972027972
+   },
+   "users": {
+    "NAT_te": 0.10101010101010101,
+    "REUP_te": 30.4,
+    "VID_te": 99.33333333333333,
+    "FINE_te": 99.66666666666667,
+    "EXPL_te": 72.0,
+    "OPT_te": 100.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 6.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 5.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 5.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 5.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 5.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "AdvQDet-style",
+   "thr": 0.9999999,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.4927456884752259,
+    "VID_te": 1.7291666666666667,
+    "FINE_te": 1.3015873015873016,
+    "EXPL_te": 0.05157593123209169,
+    "OPT_te": 0.09324009324009325
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 1.8,
+    "VID_te": 23.0,
+    "FINE_te": 23.666666666666668,
+    "EXPL_te": 14.0,
+    "OPT_te": 2.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 70.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 166.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 32.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "GWAD-style",
+   "thr": 0.2,
+   "fpr": {
+    "NAT_te": 0.04,
+    "REUP_te": 0.6843690117711471,
+    "VID_te": 1.0208333333333333,
+    "FINE_te": 4.111111111111112,
+    "EXPL_te": 18.89971346704871,
+    "OPT_te": 40.04662004662005
+   },
+   "users": {
+    "NAT_te": 0.20202020202020202,
+    "REUP_te": 1.8,
+    "VID_te": 8.333333333333334,
+    "FINE_te": 22.333333333333332,
+    "EXPL_te": 100.0,
+    "OPT_te": 95.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 20.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 30.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 96.96969696969697,
+     "q_med": 182.5
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 20.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    }
+   },
+   "k": 230,
+   "n": 231,
+   "rate": 99.56709956709956,
+   "lo": 97.58899261575624,
+   "hi": 99.92354349368946
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "Lee et al.",
+   "thr": 0.1,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 3.478510028653295,
+    "OPT_te": 0.0
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 56.0,
+    "OPT_te": 0.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 58.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 124.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 67.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 125.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 65.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 78.78787878787878,
+     "q_med": 316.0
+    }
+   },
+   "k": 224,
+   "n": 231,
+   "rate": 96.96969696969697,
+   "lo": 93.87817016668478,
+   "hi": 98.52453872305198
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "Margin test",
+   "thr": 0.09256417889712791,
+   "fpr": {
+    "NAT_te": 0.32,
+    "REUP_te": 0.7391185327128388,
+    "VID_te": 1.2916666666666667,
+    "FINE_te": 2.317460317460317,
+    "EXPL_te": 2.0515759312320916,
+    "OPT_te": 4.428904428904429
+   },
+   "users": {
+    "NAT_te": 1.6161616161616161,
+    "REUP_te": 2.4,
+    "VID_te": 12.666666666666666,
+    "FINE_te": 31.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 56.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 1.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 48.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "Label-only",
+   "thr": 5.0,
+   "fpr": {
+    "NAT_te": 0.08,
+    "REUP_te": 0.027374760470845878,
+    "VID_te": 0.7291666666666666,
+    "FINE_te": 5.920634920634921,
+    "EXPL_te": 71.12893982808023,
+    "OPT_te": 20.55944055944056
+   },
+   "users": {
+    "NAT_te": 0.10101010101010101,
+    "REUP_te": 0.1,
+    "VID_te": 2.3333333333333335,
+    "FINE_te": 16.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 59.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 96.96969696969697,
+     "q_med": 339.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    }
+   },
+   "k": 230,
+   "n": 231,
+   "rate": 99.56709956709956,
+   "lo": 97.58899261575624,
+   "hi": 99.92354349368946
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "TREMOR",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.43750000000000006,
+    "FINE_te": 1.1111111111111112,
+    "EXPL_te": 0.06303724928366762,
+    "OPT_te": 0.2331002331002331
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 3.6666666666666665,
+    "FINE_te": 9.333333333333334,
+    "EXPL_te": 6.0,
+    "OPT_te": 2.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 50.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 46.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "no label condition",
+   "thr": 0.9999939791055067,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.27374760470845877,
+    "VID_te": 1.5833333333333335,
+    "FINE_te": 1.380952380952381,
+    "EXPL_te": 0.05730659025787965,
+    "OPT_te": 0.09324009324009325
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 1.0,
+    "VID_te": 19.333333333333332,
+    "FINE_te": 22.333333333333332,
+    "EXPL_te": 16.0,
+    "OPT_te": 2.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 98.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 82.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 81.81818181818181,
+     "q_med": 71.0
+    }
+   },
+   "k": 225,
+   "n": 231,
+   "rate": 97.40259740259741,
+   "lo": 94.45006057540405,
+   "hi": 98.80428618428418
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "logits instead of phi",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.75,
+    "FINE_te": 2.0634920634920633,
+    "EXPL_te": 0.7392550143266475,
+    "OPT_te": 0.372960372960373
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 6.0,
+    "FINE_te": 12.0,
+    "EXPL_te": 30.0,
+    "OPT_te": 6.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 50.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 35.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "early layer instead of phi",
+   "thr": 0.9954184023309455,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.4583333333333333,
+    "FINE_te": 1.2380952380952381,
+    "EXPL_te": 0.0,
+    "OPT_te": 0.0
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 7.666666666666667,
+    "FINE_te": 10.333333333333334,
+    "EXPL_te": 0.0,
+    "OPT_te": 0.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 70.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 96.96969696969697,
+     "q_med": 42.5
+    }
+   },
+   "k": 230,
+   "n": 231,
+   "rate": 99.56709956709956,
+   "lo": 97.58899261575624,
+   "hi": 99.92354349368946
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "pixels instead of phi",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.5833333333333335,
+    "FINE_te": 1.8888888888888888,
+    "EXPL_te": 0.9742120343839542,
+    "OPT_te": 42.93706293706293
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 7.666666666666667,
+    "FINE_te": 12.0,
+    "EXPL_te": 26.0,
+    "OPT_te": 100.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "public encoder instead of phi",
+   "thr": 0.9962306090246117,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.7500000000000002,
+    "FINE_te": 1.9047619047619049,
+    "EXPL_te": 0.028653295128939826,
+    "OPT_te": 3.822843822843823
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 7.666666666666667,
+    "FINE_te": 13.666666666666666,
+    "EXPL_te": 2.0,
+    "OPT_te": 26.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 23.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 92.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 16.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "k=1",
+   "thr": 0.9944311860090548,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.027374760470845878,
+    "VID_te": 1.375,
+    "FINE_te": 1.8412698412698412,
+    "EXPL_te": 0.017191977077363897,
+    "OPT_te": 9.93006993006993
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.1,
+    "VID_te": 9.0,
+    "FINE_te": 15.333333333333334,
+    "EXPL_te": 4.0,
+    "OPT_te": 83.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 59.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "k=3",
+   "thr": 0.99,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.33333333333333337,
+    "FINE_te": 0.6031746031746033,
+    "EXPL_te": 0.0,
+    "OPT_te": 0.4195804195804196
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 3.0,
+    "FINE_te": 7.333333333333333,
+    "EXPL_te": 0.0,
+    "OPT_te": 5.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 22.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 16.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "k=12",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.7083333333333333,
+    "FINE_te": 2.555555555555556,
+    "EXPL_te": 1.0315186246418337,
+    "OPT_te": 0.4195804195804196
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 3.6666666666666665,
+    "FINE_te": 13.0,
+    "EXPL_te": 44.0,
+    "OPT_te": 6.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 40.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 27.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 27.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 91.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 64.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 26.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 64.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "store every query",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.43750000000000006,
+    "FINE_te": 1.1111111111111112,
+    "EXPL_te": 0.06303724928366762,
+    "OPT_te": 0.2331002331002331
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 3.6666666666666665,
+    "FINE_te": 9.333333333333334,
+    "EXPL_te": 6.0,
+    "OPT_te": 2.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 50.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 46.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "sketch d=16",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.5208333333333333,
+    "FINE_te": 0.8571428571428572,
+    "EXPL_te": 0.05730659025787965,
+    "OPT_te": 0.13986013986013987
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 4.333333333333333,
+    "FINE_te": 6.333333333333333,
+    "EXPL_te": 8.0,
+    "OPT_te": 3.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 16.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 50.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 39.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet20",
+   "detector": "sketch d=256",
+   "thr": 0.97,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.1041666666666667,
+    "FINE_te": 2.3968253968253967,
+    "EXPL_te": 0.3037249283667622,
+    "OPT_te": 0.6526806526806527
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 6.333333333333333,
+    "FINE_te": 14.666666666666666,
+    "EXPL_te": 20.0,
+    "OPT_te": 9.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 42.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 29.0
+    }
+   },
+   "k": 231,
+   "n": 231,
+   "rate": 100.0,
+   "lo": 98.36417397939718,
+   "hi": 100.0
+  },
+  {
+   "ds": "c10",
+   "victim": "resnet56",
+   "detector": "TREMOR",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.08,
+    "REUP_te": 0.3011223651793047,
+    "VID_te": 1.9791666666666665,
+    "FINE_te": 4.666666666666667,
+    "EXPL_te": 2.767908309455587,
+    "OPT_te": 4.450625869262865
+   },
+   "users": {
+    "NAT_te": 0.40404040404040403,
+    "REUP_te": 0.9,
+    "VID_te": 8.333333333333334,
+    "FINE_te": 22.666666666666668,
+    "EXPL_te": 90.0,
+    "OPT_te": 39.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 33.5
+    },
+    "GeoDA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "HSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 13.5
+    },
+    "RayS": {
+     "n": 12,
+     "dr": 75.0,
+     "q_med": 36.0
+    },
+    "SignOPT": {
+     "n": 12,
+     "dr": 91.66666666666667,
+     "q_med": 138.0
+    },
+    "SubHSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 16.0
+    },
+    "SurFree": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 32.5
+    }
+   },
+   "k": 80,
+   "n": 84,
+   "rate": 95.23809523809524,
+   "lo": 88.38651569729798,
+   "hi": 98.1328555345557
+  },
+  {
+   "ds": "c10",
+   "victim": "vgg13_bn",
+   "detector": "TREMOR",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.36,
+    "REUP_te": 0.41062140706268824,
+    "VID_te": 3.4791666666666665,
+    "FINE_te": 5.285714285714286,
+    "EXPL_te": 4.67621776504298,
+    "OPT_te": 6.7970204841713215
+   },
+   "users": {
+    "NAT_te": 1.8181818181818181,
+    "REUP_te": 1.1,
+    "VID_te": 11.666666666666666,
+    "FINE_te": 18.666666666666668,
+    "EXPL_te": 100.0,
+    "OPT_te": 38.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 27.5
+    },
+    "GeoDA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 17.0
+    },
+    "HSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "RayS": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 23.0
+    },
+    "SignOPT": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 212.0
+    },
+    "SubHSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 14.5
+    },
+    "SurFree": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 21.0
+    }
+   },
+   "k": 84,
+   "n": 84,
+   "rate": 100.0,
+   "lo": 95.62667346678565,
+   "hi": 99.99999999999997
+  },
+  {
+   "ds": "c10",
+   "victim": "mobilenetv2_x1_0",
+   "detector": "TREMOR",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.02,
+    "REUP_te": 0.054749520941691755,
+    "VID_te": 1.7291666666666667,
+    "FINE_te": 3.7936507936507935,
+    "EXPL_te": 3.6045845272206307,
+    "OPT_te": 2.2263450834879404
+   },
+   "users": {
+    "NAT_te": 0.10101010101010101,
+    "REUP_te": 0.2,
+    "VID_te": 9.333333333333334,
+    "FINE_te": 24.0,
+    "EXPL_te": 92.0,
+    "OPT_te": 21.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 24.5
+    },
+    "GeoDA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 14.0
+    },
+    "HSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 13.5
+    },
+    "RayS": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 36.0
+    },
+    "SignOPT": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 39.5
+    },
+    "SubHSJA": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 13.5
+    },
+    "SurFree": {
+     "n": 12,
+     "dr": 100.0,
+     "q_med": 20.0
+    }
+   },
+   "k": 84,
+   "n": 84,
+   "rate": 100.0,
+   "lo": 95.62667346678565,
+   "hi": 99.99999999999997
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "SD",
+   "thr": 0.5,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 13.230659025787967,
+    "OPT_te": 0.0
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 75.0,
+    "OPT_te": 0.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 109.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 51.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 51.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "Blacklight",
+   "thr": 47.0,
+   "fpr": {
+    "NAT_te": 0.04,
+    "REUP_te": 1.3845466726217062,
+    "VID_te": 0.78125,
+    "FINE_te": 0.7619047619047619,
+    "EXPL_te": 55.50143266475644,
+    "OPT_te": 3.381924198250729
+   },
+   "users": {
+    "NAT_te": 0.2032520325203252,
+    "REUP_te": 5.0,
+    "VID_te": 8.0,
+    "FINE_te": 12.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 30.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 91.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "PIHA",
+   "thr": 0.0,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 14.158106297454221,
+    "VID_te": 18.875,
+    "FINE_te": 17.80952380952381,
+    "EXPL_te": 0.4512893982808023,
+    "OPT_te": 83.55685131195335
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 36.0,
+    "VID_te": 81.0,
+    "FINE_te": 89.2,
+    "EXPL_te": 50.0,
+    "OPT_te": 100.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 4.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 4.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 4.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 4.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 4.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "AdvQDet-style",
+   "thr": 0.9999075085272279,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.8485931219294328,
+    "VID_te": 1.28125,
+    "FINE_te": 0.8761904761904762,
+    "EXPL_te": 0.0,
+    "OPT_te": 0.8746355685131195
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 3.0,
+    "VID_te": 12.0,
+    "FINE_te": 10.4,
+    "EXPL_te": 0.0,
+    "OPT_te": 11.25
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 59.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "GWAD-style",
+   "thr": 0.8200000000000001,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.40625,
+    "FINE_te": 0.0,
+    "EXPL_te": 16.002865329512893,
+    "OPT_te": 12.478134110787172
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 3.0,
+    "FINE_te": 0.0,
+    "EXPL_te": 100.0,
+    "OPT_te": 51.25
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 18.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 20.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 40.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 257.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 21.21212121212121,
+     "q_med": 6.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 40.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 45.45454545454545,
+     "q_med": 424.0
+    }
+   },
+   "k": 185,
+   "n": 229,
+   "rate": 80.78602620087337,
+   "lo": 75.19206229649711,
+   "hi": 85.364126975523
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "Lee et al.",
+   "thr": 0.096,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.0,
+    "FINE_te": 0.20952380952380953,
+    "EXPL_te": 21.275071633237822,
+    "OPT_te": 5.539358600583091
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 9.5,
+    "FINE_te": 2.4,
+    "EXPL_te": 100.0,
+    "OPT_te": 37.5
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 125.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 63.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 93.75,
+     "q_med": 70.5
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 15.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 171.5
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 75.75757575757575,
+     "q_med": 363.0
+    }
+   },
+   "k": 219,
+   "n": 229,
+   "rate": 95.63318777292577,
+   "lo": 92.14955780406865,
+   "hi": 97.61103480481223
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "Margin test",
+   "thr": 0.016652387566325318,
+   "fpr": {
+    "NAT_te": 0.4,
+    "REUP_te": 0.8039303260384101,
+    "VID_te": 0.43750000000000006,
+    "FINE_te": 0.41904761904761906,
+    "EXPL_te": 1.0601719197707737,
+    "OPT_te": 2.2740524781341107
+   },
+   "users": {
+    "NAT_te": 2.032520325203252,
+    "REUP_te": 3.0,
+    "VID_te": 5.0,
+    "FINE_te": 6.8,
+    "EXPL_te": 72.5,
+    "OPT_te": 40.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 54.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "Label-only",
+   "thr": 5.0,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.044662795891022775,
+    "VID_te": 0.1875,
+    "FINE_te": 2.3047619047619046,
+    "EXPL_te": 39.749283667621775,
+    "OPT_te": 7.580174927113703
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.16666666666666666,
+    "VID_te": 2.0,
+    "FINE_te": 6.4,
+    "EXPL_te": 85.0,
+    "OPT_te": 36.25
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 531.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 21.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 170.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 96.96969696969697,
+     "q_med": 12.0
+    }
+   },
+   "k": 228,
+   "n": 229,
+   "rate": 99.56331877729258,
+   "lo": 97.56829457233874,
+   "hi": 99.92287539041703
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "TREMOR",
+   "thr": 0.9299999999999999,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.78125,
+    "FINE_te": 1.7333333333333332,
+    "EXPL_te": 1.511461318051576,
+    "OPT_te": 0.8746355685131195
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 5.5,
+    "FINE_te": 11.6,
+    "EXPL_te": 32.5,
+    "OPT_te": 8.75
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 32.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 26.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "no label condition",
+   "thr": 0.9982730167093405,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.31263957123715946,
+    "VID_te": 1.25,
+    "FINE_te": 2.2285714285714286,
+    "EXPL_te": 0.0,
+    "OPT_te": 3.5568513119533525
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 1.0,
+    "VID_te": 5.5,
+    "FINE_te": 15.2,
+    "EXPL_te": 0.0,
+    "OPT_te": 40.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 9.5
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 2.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 9.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "logits instead of phi",
+   "thr": 0.94,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.25,
+    "FINE_te": 2.0,
+    "EXPL_te": 5.85243553008596,
+    "OPT_te": 1.4577259475218658
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 7.0,
+    "FINE_te": 10.8,
+    "EXPL_te": 42.5,
+    "OPT_te": 12.5
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 23.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 19.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "early layer instead of phi",
+   "thr": 0.99,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.15625,
+    "FINE_te": 0.7428571428571429,
+    "EXPL_te": 2.786532951289398,
+    "OPT_te": 0.05830903790087463
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.5,
+    "FINE_te": 5.6,
+    "EXPL_te": 57.5,
+    "OPT_te": 1.25
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 34.5
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 27.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "pixels instead of phi",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.16,
+    "REUP_te": 0.08932559178204555,
+    "VID_te": 0.96875,
+    "FINE_te": 1.8285714285714287,
+    "EXPL_te": 7.141833810888253,
+    "OPT_te": 50.55393586005831
+   },
+   "users": {
+    "NAT_te": 0.8130081300813008,
+    "REUP_te": 0.3333333333333333,
+    "VID_te": 5.5,
+    "FINE_te": 7.6,
+    "EXPL_te": 55.0,
+    "OPT_te": 100.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 28.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 11.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "public encoder instead of phi",
+   "thr": 0.9199999999999999,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.9062499999999999,
+    "FINE_te": 2.1142857142857143,
+    "EXPL_te": 2.2779369627507164,
+    "OPT_te": 13.352769679300291
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 6.0,
+    "FINE_te": 11.2,
+    "EXPL_te": 40.0,
+    "OPT_te": 91.25
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 34.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 16.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "k=1",
+   "thr": 0.98,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.2679767753461367,
+    "VID_te": 1.375,
+    "FINE_te": 2.2285714285714286,
+    "EXPL_te": 0.7593123209169055,
+    "OPT_te": 15.451895043731778
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 1.0,
+    "VID_te": 6.5,
+    "FINE_te": 12.0,
+    "EXPL_te": 22.5,
+    "OPT_te": 97.5
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 8.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 7.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 7.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "k=3",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 1.3125,
+    "FINE_te": 2.5142857142857142,
+    "EXPL_te": 1.1103151862464185,
+    "OPT_te": 4.373177842565598
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 7.0,
+    "FINE_te": 12.8,
+    "EXPL_te": 30.0,
+    "OPT_te": 38.75
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 26.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 10.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 9.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 10.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "k=12",
+   "thr": 0.74,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.2233139794551139,
+    "VID_te": 1.6875,
+    "FINE_te": 2.457142857142857,
+    "EXPL_te": 36.21776504297994,
+    "OPT_te": 2.2740524781341107
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.6666666666666666,
+    "VID_te": 7.5,
+    "FINE_te": 14.4,
+    "EXPL_te": 97.5,
+    "OPT_te": 20.0
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 60.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 24.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 24.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 44.5
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 24.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 30.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "store every query",
+   "thr": 0.9299999999999999,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.78125,
+    "FINE_te": 1.7333333333333332,
+    "EXPL_te": 1.511461318051576,
+    "OPT_te": 0.8746355685131195
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 5.5,
+    "FINE_te": 11.6,
+    "EXPL_te": 32.5,
+    "OPT_te": 8.75
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 32.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 26.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "sketch d=16",
+   "thr": 0.95,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.6875,
+    "FINE_te": 1.2,
+    "EXPL_te": 1.7263610315186246,
+    "OPT_te": 0.5247813411078718
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 5.5,
+    "FINE_te": 8.8,
+    "EXPL_te": 30.0,
+    "OPT_te": 3.75
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 34.5
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 29.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "resnet50",
+   "detector": "sketch d=256",
+   "thr": 0.9299999999999999,
+   "fpr": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 0.75,
+    "FINE_te": 1.866666666666667,
+    "EXPL_te": 1.5544412607449856,
+    "OPT_te": 1.0495626822157436
+   },
+   "users": {
+    "NAT_te": 0.0,
+    "REUP_te": 0.0,
+    "VID_te": 5.5,
+    "FINE_te": 12.0,
+    "EXPL_te": 32.5,
+    "OPT_te": 12.5
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 56.0
+    },
+    "GeoDA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "HSJA": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "RayS": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 32.0
+    },
+    "SignOPT": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 49.0
+    },
+    "SubHSJA": {
+     "n": 32,
+     "dr": 100.0,
+     "q_med": 13.0
+    },
+    "SurFree": {
+     "n": 33,
+     "dr": 100.0,
+     "q_med": 25.0
+    }
+   },
+   "k": 229,
+   "n": 229,
+   "rate": 100.0,
+   "lo": 98.35012300207524,
+   "hi": 100.0
+  },
+  {
+   "ds": "in",
+   "victim": "vit_b_16",
+   "detector": "TREMOR",
+   "thr": 0.81,
+   "fpr": {
+    "NAT_te": 0.12,
+    "REUP_te": 0.044662795891022775,
+    "VID_te": 3.75,
+    "FINE_te": 2.9142857142857146,
+    "EXPL_te": 22.936962750716333,
+    "OPT_te": 6.724637681159421
+   },
+   "users": {
+    "NAT_te": 0.6097560975609756,
+    "REUP_te": 0.16666666666666666,
+    "VID_te": 11.5,
+    "FINE_te": 10.0,
+    "EXPL_te": 80.0,
+    "OPT_te": 53.75
+   },
+   "per_attack": {
+    "Boundary": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 57.5
+    },
+    "GeoDA": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 12.5
+    },
+    "HSJA": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 12.5
+    },
+    "RayS": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 26.0
+    },
+    "SignOPT": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 16.5
+    },
+    "SubHSJA": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 12.0
+    },
+    "SurFree": {
+     "n": 10,
+     "dr": 100.0,
+     "q_med": 16.0
+    }
+   },
+   "k": 70,
+   "n": 70,
+   "rate": 100.0,
+   "lo": 94.79751251327164,
+   "hi": 99.99999999999997
+  }
+ ],
+ "errors": {
+  "active": {
+   "count": 0,
+   "keys": [],
+   "messages": []
+  },
+  "ablation": {
+   "count": 0,
+   "keys": [],
+   "messages": []
+  },
+  "surrogate": {
+   "count": 0,
+   "keys": [],
+   "messages": []
+  },
+  "floor": {
+   "count": 0,
+   "keys": [],
+   "messages": []
+  }
+ }
+}

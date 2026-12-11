@@ -1,0 +1,17 @@
+{
+ "changed": {
+  "c10/resnet20": [],
+  "c10/resnet56": [],
+  "c10/vgg13_bn": [],
+  "c10/mobilenetv2_x1_0": [],
+  "in/resnet50": [],
+  "in/vit_b_16": []
+ },
+ "dropped": {
+  "active": 232,
+  "ablation": 0,
+  "surrogate": 0
+ },
+ "moved": [],
+ "t": 1796703818.6682005
+}

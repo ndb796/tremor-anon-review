@@ -7,7 +7,7 @@ Usage
 RUN_DIR is an unpacked result bundle of the v18 notebook (passive_*.json, coupling/, traces/,
 active/, ablation/, cost.json, paper_artifacts/). The CIFAR-10 and ImageNet runs of v18.2 write
 separate folders, so several RUN_DIRs may be given: files are looked up in order and ledgers are
-merged. PILOT_DIR holds the CPU pilot (out/*.json and cache/stats_k32.pkl), default ../code/pilot.
+merged. PILOT_DIR holds the CPU pilot (out/*.json and cache/stats_k32.pkl), default code/pilot.
 
 Every figure is drawn at print size (one column = 3.33 in = 241 pt, full width = 7.0 in = 506 pt)
 and saved at exactly that width (NAME.pdf for LaTeX, NAME.png at 300 dpi for review). A figure is
@@ -26,7 +26,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, ".")
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from tremor_style import *  # noqa: E402,F401,F403  (palette, ENTITY, apply_style, setup_axes, plot_series, QA)
 import tremor_style as TS  # noqa: E402
 
@@ -36,7 +36,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch, Rectangle  # noqa: E402
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator  # noqa: E402
 
-DEFAULT_PILOT = os.environ.get("TREMOR_PILOT_DIR", "../code/pilot")
+DEFAULT_PILOT = os.environ.get("TREMOR_PILOT_DIR", __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "pilot"))
 MIN_FONT_PT = 6.2
 
 # Exact ACM sigconf widths of DESIGN.md (241 pt and 506 pt). tremor_style.COL_W / TEXT_W are the
